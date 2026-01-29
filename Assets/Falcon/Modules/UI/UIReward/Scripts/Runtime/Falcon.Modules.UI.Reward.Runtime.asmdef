@@ -1,0 +1,22 @@
+{
+    "name": "Falcon.Modules.UI.Reward.Runtime",
+    "rootNamespace": "Falcon.Modules.UI.Reward.Runtime",
+    "references": [
+        "Falcon.Modules.Core.GameData.Runtime",
+        "Falcon.Helpers.EventBus",
+        "Falcon.Helpers.UI",
+        "Localize",
+        "Unity.TextMeshPro",
+        "DOTween.Modules",
+        "DOTweenPro.Scripts"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: e867aa2747bfbdc4db3e5bbcf76d7cb6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4662515857672776998
+    second: modular_aura03_0
+  - first:
+      213: -7019457742520355201
+    second: modular_aura03_1
+  - first:
+      213: -1567015751149830034
+    second: modular_aura03_2
+  - first:
+      213: 1990981688404707275
+    second: modular_aura03_3
+  - first:
+      213: 4189356605704086935
+    second: modular_aura03_4
+  - first:
+      213: -8671635209075256703
+    second: modular_aura03_5
+  - first:
+      213: 3963682061636366538
+    second: modular_aura03_6
+  - first:
+      213: 7392788165436190105
+    second: modular_aura03_7
+  - first:
+      213: 2322833964638536530
+    second: modular_aura03_8
+  - first:
+      213: -1759543689211169696
+    second: modular_aura03_9
+  - first:
+      213: -6100676654557730325
+    second: modular_aura03_10
+  - first:
+      213: -8319596751908430120
+    second: modular_aura03_11
+  - first:
+      213: 1224202698261564387
+    second: modular_aura03_12
+  - first:
+      213: 8245215955402450503
+    second: modular_aura03_13
+  - first:
+      213: -6916390224269468711
+    second: modular_aura03_14
+  - first:
+      213: -4964593119939657155
+    second: modular_aura03_15
+  - first:
+      213: -5065541594384276068
+    second: modular_aura03_16
+  - first:
+      213: -8022194493286932132
+    second: modular_aura03_17
+  - first:
+      213: -8942331053445076629
+    second: modular_aura03_18
+  - first:
+      213: -2332243751387749767
+    second: modular_aura03_19
+  - first:
+      213: -8914182016304766366
+    second: modular_aura03_20
+  - first:
+      213: 2069020296041795280
+    second: modular_aura03_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: modular_aura03_0
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 491
+        width: 47
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2d9cfc78a6b4fb0800000000000000
+      internalID: -4662515857672776998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_1
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 497
+        width: 112
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f767535bf50e59e90800000000000000
+      internalID: -7019457742520355201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_2
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 491
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60c54b0a77d04ae0800000000000000
+      internalID: -1567015751149830034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_3
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 473
+        width: 128
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc78ba30c4361ab10800000000000000
+      internalID: 1990981688404707275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_4
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 36
+        width: 441
+        height: 445
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795ad6003a5932a30800000000000000
+      internalID: 4189356605704086935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_5
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 473
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1829c4db8b928a780800000000000000
+      internalID: -8671635209075256703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_6
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 359
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac07c66a5d3d10730800000000000000
+      internalID: 3963682061636366538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_7
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 371
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d2984faa5789660800000000000000
+      internalID: 7392788165436190105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_8
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 323
+        width: 92
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2530e761f2d5c3020800000000000000
+      internalID: 2322833964638536530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_9
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 287
+        width: 13
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064b9cd4658d497e0800000000000000
+      internalID: -1759543689211169696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_10
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 341
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9619bc7ea065ba0800000000000000
+      internalID: -6100676654557730325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_11
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 293
+        width: 8
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de110055dada8c80800000000000000
+      internalID: -8319596751908430120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 193
+        width: 9
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb84f23edd3df010800000000000000
+      internalID: 1224202698261564387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_13
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 114
+        width: 38
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7466526f934ec6270800000000000000
+      internalID: 8245215955402450503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_14
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 189
+        width: 10
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db1f625cbb0400a0800000000000000
+      internalID: -6916390224269468711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_15
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 121
+        width: 26
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3206a76cd83a1bb0800000000000000
+      internalID: -4964593119939657155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_16
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 168
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9562cf12c493b9b0800000000000000
+      internalID: -5065541594384276068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_17
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 35
+        width: 86
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51a98c9c907ba090800000000000000
+      internalID: -8022194493286932132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_18
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 23
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69267f094576e380800000000000000
+      internalID: -8942331053445076629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_19
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 12
+        width: 151
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972a8e43aa432afd0800000000000000
+      internalID: -2332243751387749767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_20
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 5
+        width: 85
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262aafe7fa67a4480800000000000000
+      internalID: -8914182016304766366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modular_aura03_21
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 5
+        width: 45
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de05a24ff2a6bc10800000000000000
+      internalID: 2069020296041795280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      modular_aura03_0: -4662515857672776998
+      modular_aura03_1: -7019457742520355201
+      modular_aura03_10: -6100676654557730325
+      modular_aura03_11: -8319596751908430120
+      modular_aura03_12: 1224202698261564387
+      modular_aura03_13: 8245215955402450503
+      modular_aura03_14: -6916390224269468711
+      modular_aura03_15: -4964593119939657155
+      modular_aura03_16: -5065541594384276068
+      modular_aura03_17: -8022194493286932132
+      modular_aura03_18: -8942331053445076629
+      modular_aura03_19: -2332243751387749767
+      modular_aura03_2: -1567015751149830034
+      modular_aura03_20: -8914182016304766366
+      modular_aura03_21: 2069020296041795280
+      modular_aura03_3: 1990981688404707275
+      modular_aura03_4: 4189356605704086935
+      modular_aura03_5: -8671635209075256703
+      modular_aura03_6: 3963682061636366538
+      modular_aura03_7: 7392788165436190105
+      modular_aura03_8: 2322833964638536530
+      modular_aura03_9: -1759543689211169696
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

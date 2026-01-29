@@ -1,0 +1,289 @@
+{
+"skeleton": {
+	"hash": "xUuqjRuB7CE",
+	"spine": "4.2.43",
+	"x": -255.86,
+	"y": -21.47,
+	"width": 506,
+	"height": 502.76,
+	"images": "./images/",
+	"audio": "./audio"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "Foam_bottom", "parent": "root", "length": 117.18, "rotation": 89.19, "x": 20.47, "y": 3.92 },
+	{ "name": "Foam_top close", "parent": "Foam_bottom", "length": 116.36, "rotation": 2.04, "x": 142.71, "y": 16.15 },
+	{ "name": "Foam_top open", "parent": "Foam_bottom", "length": 113.21, "rotation": -34.63, "x": 119.93, "y": -18.24 }
+],
+"slots": [
+	{ "name": "Foam_top open copy", "bone": "Foam_top open" },
+	{ "name": "Foam_bottom copy", "bone": "Foam_bottom", "attachment": "Foam_bottom copy" },
+	{ "name": "Foam_top close copy", "bone": "Foam_top close", "attachment": "Foam_top close copy" },
+	{ "name": "Foam_top open", "bone": "Foam_top open" },
+	{ "name": "Foam_bottom", "bone": "Foam_bottom", "attachment": "Foam_bottom" },
+	{ "name": "Foam_top close", "bone": "Foam_top close", "attachment": "Foam_top close" }
+],
+"skins": [
+	{
+		"name": "Bronze",
+		"attachments": {
+			"Foam_bottom": {
+				"Foam_bottom": { "path": "Bronze_bottom", "x": 59.15, "y": 33.1, "rotation": -89.19, "width": 366, "height": 124 }
+			},
+			"Foam_bottom copy": {
+				"Foam_bottom copy": { "path": "Bronze_bottom copy", "x": 59.15, "y": 33.1, "rotation": -89.19, "width": 382, "height": 142 }
+			},
+			"Foam_top close": {
+				"Foam_top close": { "type": "linkedmesh", "path": "Bronze_top close", "skin": "Foam", "parent": "Foam_top close", "width": 463, "height": 214 }
+			},
+			"Foam_top close copy": {
+				"Foam_top close copy": { "type": "linkedmesh", "path": "Bronze_top close copy", "skin": "Foam", "parent": "Foam_top close copy", "width": 480, "height": 231 }
+			},
+			"Foam_top open": {
+				"Foam_top open": { "path": "Bronze_top open", "x": 63.1, "y": -26.65, "rotation": -54.56, "width": 460, "height": 247 }
+			},
+			"Foam_top open copy": {
+				"Foam_top open copy": { "path": "Bronze_top open copy", "x": 63.1, "y": -26.65, "rotation": -54.56, "width": 477, "height": 265 }
+			}
+		}
+	},
+	{
+		"name": "Foam",
+		"attachments": {
+			"Foam_bottom": {
+				"Foam_bottom": { "x": 59.15, "y": 33.1, "rotation": -89.19, "width": 366, "height": 124 }
+			},
+			"Foam_bottom copy": {
+				"Foam_bottom copy": { "x": 59.15, "y": 33.1, "rotation": -89.19, "width": 382, "height": 142 }
+			},
+			"Foam_top close": {
+				"Foam_top close": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.70225, 1, 0, 1, 0, 0.39002, 0, 0, 0.66478, 0, 1, 0, 0.68664, 0.41564 ],
+					"triangles": [ 3, 4, 5, 7, 5, 6, 3, 5, 7, 2, 3, 7, 0, 1, 7, 2, 7, 1, 0, 7, 6 ],
+					"vertices": [ -63.62, -200.55, -60.82, -69.87, -54.22, 238.35, 76.29, 235.55, 159.73, 233.76, 153.48, -58.01, 150.33, -205.14, 64.35, -65.7 ],
+					"hull": 7,
+					"edges": [ 0, 12, 8, 10, 10, 12, 10, 14, 0, 2, 2, 4, 14, 2, 4, 6, 6, 8, 6, 14 ],
+					"width": 439,
+					"height": 214
+				}
+			},
+			"Foam_top close copy": {
+				"Foam_top close copy": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ -71.79, -208.38, -62.05, 246.52, 168.9, 241.57, 159.15, -213.33 ],
+					"hull": 4,
+					"edges": [ 0, 2, 2, 4, 4, 6, 0, 6 ],
+					"width": 455,
+					"height": 231
+				}
+			},
+			"Foam_top open": {
+				"Foam_top open": { "x": 63.1, "y": -26.65, "rotation": -54.56, "width": 447, "height": 246 }
+			},
+			"Foam_top open copy": {
+				"Foam_top open copy": { "x": 63.1, "y": -26.65, "rotation": -54.56, "width": 463, "height": 264 }
+			}
+		}
+	},
+	{
+		"name": "Silver",
+		"attachments": {
+			"Foam_bottom": {
+				"Foam_bottom": { "path": "Silver_bottom", "x": 59.15, "y": 33.1, "rotation": -89.19, "width": 383, "height": 155 }
+			},
+			"Foam_bottom copy": {
+				"Foam_bottom copy": { "path": "Silver_bottom copy", "x": 59.15, "y": 33.1, "rotation": -89.19, "width": 399, "height": 171 }
+			},
+			"Foam_top close": {
+				"Foam_top close": { "path": "Silver_top close", "x": 91.21, "y": 7.75, "rotation": -91.23, "width": 463, "height": 276 }
+			},
+			"Foam_top close copy": {
+				"Foam_top close copy": { "path": "Silver_top close copy", "x": 91.7, "y": 7.24, "rotation": -91.23, "width": 480, "height": 293 }
+			},
+			"Foam_top open": {
+				"Foam_top open": { "path": "Silver_top open", "x": 63.1, "y": -26.65, "rotation": -54.56, "width": 460, "height": 254 }
+			},
+			"Foam_top open copy": {
+				"Foam_top open copy": { "path": "Silver_top open copy", "x": 63.1, "y": -26.65, "rotation": -54.56, "width": 477, "height": 272 }
+			}
+		}
+	},
+	{
+		"name": "Silver2",
+		"attachments": {
+			"Foam_bottom": {
+				"Foam_bottom": { "name": "Gold_ Bottom", "x": 59.15, "y": 33.1, "rotation": -89.19, "width": 383, "height": 154 }
+			},
+			"Foam_bottom copy": {
+				"Foam_bottom copy": { "name": "Gold_ Bottom copy", "x": 59.15, "y": 33.1, "rotation": -89.19, "width": 399, "height": 170 }
+			},
+			"Foam_top close": {
+				"Foam_top close": { "name": "Gold_ top close", "x": 140.12, "y": 6.7, "rotation": -91.23, "width": 488, "height": 371 }
+			},
+			"Foam_top close copy": {
+				"Foam_top close copy": { "name": "Gold_ top close copy", "x": 140.61, "y": 6.19, "rotation": -91.23, "width": 506, "height": 388 }
+			},
+			"Foam_top open": {
+				"Foam_top open": { "name": "Gold_ top open", "x": 63.1, "y": -26.65, "rotation": -54.56, "width": 487, "height": 282 }
+			},
+			"Foam_top open copy": {
+				"Foam_top open copy": { "name": "Gold_ top open copy", "x": 63.1, "y": -26.65, "rotation": -54.56, "width": 504, "height": 299 }
+			}
+		}
+	}
+],
+"animations": {
+	"idle": {
+		"bones": {
+			"Foam_bottom": {
+				"translate": [
+					{
+						"time": 0.1667,
+						"curve": [ 0.217, 0, 0.216, 0, 0.217, 0, 0.216, 26.57 ]
+					},
+					{
+						"time": 0.2667,
+						"y": 26.57,
+						"curve": [ 0.318, 0, 0.382, 0, 0.318, 26.57, 0.382, 0 ]
+					},
+					{ "time": 0.4333 }
+				],
+				"scale": [
+					{
+						"curve": [ 0.066, 1, 0.101, 0.937, 0.066, 1, 0.101, 1.055 ]
+					},
+					{
+						"time": 0.1667,
+						"x": 0.937,
+						"y": 1.055,
+						"curve": [ 0.245, 0.937, 0.288, 1.106, 0.245, 1.055, 0.288, 0.89 ]
+					},
+					{
+						"time": 0.3667,
+						"x": 1.106,
+						"y": 0.89,
+						"curve": [ 0.409, 1.106, 0.457, 0.937, 0.409, 0.89, 0.457, 1.055 ]
+					},
+					{
+						"time": 0.5,
+						"x": 0.937,
+						"y": 1.055,
+						"curve": [ 0.55, 0.937, 0.617, 1, 0.55, 1.055, 0.617, 1 ]
+					},
+					{ "time": 0.6667 }
+				],
+				"shear": [
+					{ "time": 2 }
+				]
+			}
+		}
+	},
+	"idle-open": {
+		"slots": {
+			"Foam_top close": {
+				"attachment": [
+					{}
+				]
+			},
+			"Foam_top close copy": {
+				"attachment": [
+					{}
+				]
+			},
+			"Foam_top open": {
+				"attachment": [
+					{ "name": "Foam_top open" }
+				]
+			},
+			"Foam_top open copy": {
+				"attachment": [
+					{ "name": "Foam_top open copy" }
+				]
+			}
+		}
+	},
+	"open": {
+		"slots": {
+			"Foam_top close": {
+				"attachment": [
+					{ "time": 0.3333 }
+				]
+			},
+			"Foam_top close copy": {
+				"attachment": [
+					{ "time": 0.3333 }
+				]
+			},
+			"Foam_top open": {
+				"attachment": [
+					{ "time": 0.3333, "name": "Foam_top open" }
+				]
+			},
+			"Foam_top open copy": {
+				"attachment": [
+					{ "time": 0.3333, "name": "Foam_top open copy" }
+				]
+			}
+		},
+		"bones": {
+			"Foam_bottom": {
+				"translate": [
+					{
+						"time": 0.2333,
+						"curve": [ 0.263, 0, 0.303, 0, 0.25, 23.47, 0.303, 60.5 ]
+					},
+					{
+						"time": 0.3333,
+						"y": 60.5,
+						"curve": [ 0.389, 0, 0.444, 0, 0.389, 60.5, 0.466, 27.11 ]
+					},
+					{ "time": 0.5 }
+				],
+				"scale": [
+					{
+						"curve": [ 0.078, 1, 0.156, 0.905, 0.078, 1, 0.156, 1.083 ]
+					},
+					{
+						"time": 0.2333,
+						"x": 0.905,
+						"y": 1.083,
+						"curve": [ 0.273, 0.905, 0.327, 1.228, 0.273, 1.083, 0.327, 0.8 ]
+					},
+					{
+						"time": 0.3667,
+						"x": 1.228,
+						"y": 0.8,
+						"curve": [ 0.433, 1.228, 0.5, 0.905, 0.433, 0.8, 0.5, 1.083 ]
+					},
+					{
+						"time": 0.5667,
+						"x": 0.905,
+						"y": 1.083,
+						"curve": [ 0.622, 0.905, 0.678, 1, 0.622, 1.083, 0.678, 1 ]
+					},
+					{ "time": 0.7333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				],
+				"shear": [
+					{},
+					{ "time": 0.2333, "x": 5.01 },
+					{ "time": 0.4, "x": -8.91 },
+					{ "time": 0.6, "x": 5.19 },
+					{ "time": 0.7667 }
+				]
+			},
+			"Foam_top open": {
+				"shear": [
+					{ "time": 0.3333 },
+					{ "time": 0.4, "x": -15.65, "y": 11.71 },
+					{ "time": 0.5, "x": -5.76, "y": 4.57 },
+					{ "time": 0.7 }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,20 @@
+Box-New.png
+size:184,536
+filter:Linear,Linear
+pma:true
+Tag
+bounds:2,111,130,102
+bottom
+bounds:2,414,177,120
+close
+bounds:2,296,177,116
+top piece1
+bounds:2,215,173,79
+top piece2
+bounds:2,50,171,59
+top piece3
+bounds:2,2,46,86
+rotate:90
+top piece4
+bounds:90,2,46,86
+rotate:90

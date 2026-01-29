@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8517b21d476238489b6b3fc7b9736cb, type: 3}
+  m_Name: GirlRestaurantAnimation
+  m_EditorClassIdentifier: 
+  _animationConfigs:
+  - _animationName: Default
+    _animationSteps:
+    - _stepType: 0
+      _animationSystemType: 0
+      _loop: 1
+      _singleAnimationName: idle
+      _blendAnimationNames: []
+      _stepDuration: -1
+      _mixDuration: 0.1
+    _loop: 1
+  _minRandomInterval: 5
+  _maxRandomInterval: 8
+  _defaultMixDuration: 0.2

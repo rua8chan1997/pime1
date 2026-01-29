@@ -1,0 +1,14 @@
+Anim_normal grill.png
+size:788,240
+filter:Linear,Linear
+pma:true
+Grill
+bounds:2,13,302,222
+Top
+bounds:306,2,233,190
+rotate:90
+coal
+bounds:498,16,219,156
+rotate:90
+glow (150)
+bounds:656,107,128,128

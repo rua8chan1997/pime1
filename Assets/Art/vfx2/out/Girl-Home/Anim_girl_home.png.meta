@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: 48d8333f6ef0c3d479e259462f35e306
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7870450838716848203
+    second: Anim_girl_home_0
+  - first:
+      213: 6848947569309991494
+    second: Anim_girl_home_1
+  - first:
+      213: 3458436285403909652
+    second: Anim_girl_home_2
+  - first:
+      213: 1631351854822397104
+    second: Anim_girl_home_3
+  - first:
+      213: 8769569520650625130
+    second: Anim_girl_home_4
+  - first:
+      213: -7178495596864520652
+    second: Anim_girl_home_5
+  - first:
+      213: -1621749764054872506
+    second: Anim_girl_home_6
+  - first:
+      213: 6188878934251777521
+    second: Anim_girl_home_7
+  - first:
+      213: 3755870896375023881
+    second: Anim_girl_home_8
+  - first:
+      213: 6817880933737543307
+    second: Anim_girl_home_9
+  - first:
+      213: -2450850861331583040
+    second: Anim_girl_home_10
+  - first:
+      213: -8396463878684028020
+    second: Anim_girl_home_11
+  - first:
+      213: 7441528558884900399
+    second: Anim_girl_home_12
+  - first:
+      213: -662825713093181223
+    second: Anim_girl_home_13
+  - first:
+      213: 7166543261475683114
+    second: Anim_girl_home_14
+  - first:
+      213: -6615721494649064930
+    second: Anim_girl_home_15
+  - first:
+      213: 9223001907669312771
+    second: Anim_girl_home_16
+  - first:
+      213: 4383681873399706139
+    second: Anim_girl_home_17
+  - first:
+      213: 3871060018250356382
+    second: Anim_girl_home_18
+  - first:
+      213: -8306612461602419381
+    second: Anim_girl_home_19
+  - first:
+      213: 3247641335642496781
+    second: Anim_girl_home_20
+  - first:
+      213: 5992633436620864435
+    second: Anim_girl_home_21
+  - first:
+      213: -3199808021768302416
+    second: Anim_girl_home_22
+  - first:
+      213: -8454465743536651638
+    second: Anim_girl_home_23
+  - first:
+      213: -1237208609150131453
+    second: Anim_girl_home_24
+  - first:
+      213: 8821610798316960469
+    second: Anim_girl_home_25
+  - first:
+      213: -4695815022338930038
+    second: Anim_girl_home_26
+  - first:
+      213: 2302461370146609494
+    second: Anim_girl_home_27
+  - first:
+      213: 8768150463314227759
+    second: Anim_girl_home_28
+  - first:
+      213: -5061907778992276628
+    second: Anim_girl_home_29
+  - first:
+      213: 2050194663191030903
+    second: Anim_girl_home_30
+  - first:
+      213: 1577346808689712364
+    second: Anim_girl_home_31
+  - first:
+      213: -5082437579333706228
+    second: Anim_girl_home_32
+  - first:
+      213: -802482052409878891
+    second: Anim_girl_home_33
+  - first:
+      213: 1470258988173833636
+    second: Anim_girl_home_34
+  - first:
+      213: -6229390459135170561
+    second: Anim_girl_home_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Anim_girl_home_0
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1
+        width: 136
+        height: 708
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4894ef9655793d60800000000000000
+      internalID: 7870450838716848203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_1
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 655
+        width: 73
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6424ff9e6895c0f50800000000000000
+      internalID: 6848947569309991494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_2
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 654
+        width: 47
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e42dd5a75deff20800000000000000
+      internalID: 3458436285403909652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_3
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 677
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b41d526ed9b3a610800000000000000
+      internalID: 1631351854822397104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_4
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 599
+        width: 105
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60297f0405c3b970800000000000000
+      internalID: 8769569520650625130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_5
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 597
+        width: 98
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e3f27b94cd06c90800000000000000
+      internalID: -7178495596864520652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_6
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 600
+        width: 88
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e8fe69e236e79e0800000000000000
+      internalID: -1621749764054872506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_7
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 640
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fda9f1c99053e550800000000000000
+      internalID: 6188878934251777521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 4
+        width: 675
+        height: 626
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90949a84ea88f1430800000000000000
+      internalID: 3755870896375023881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_9
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 533
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86b558269afd9e50800000000000000
+      internalID: 6817880933737543307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_10
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 488
+        width: 96
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfeed47024dcfdd0800000000000000
+      internalID: -2450850861331583040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_11
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 538
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83d3a5b694c97b80800000000000000
+      internalID: -8396463878684028020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_12
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 470
+        width: 95
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e42422cce954760800000000000000
+      internalID: 7441528558884900399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_13
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 470
+        width: 108
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d00617968b2dc6f0800000000000000
+      internalID: -662825713093181223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_14
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 467
+        width: 99
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b3ab7502da47360800000000000000
+      internalID: 7166543261475683114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_15
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 378
+        width: 119
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12b68a2a5c3034a0800000000000000
+      internalID: -6615721494649064930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_16
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 340
+        width: 87
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30521659e5faeff70800000000000000
+      internalID: 9223001907669312771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_17
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 367
+        width: 95
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12fe482077f5dc30800000000000000
+      internalID: 4383681873399706139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_18
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 340
+        width: 99
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96970ca394c8b530800000000000000
+      internalID: 3871060018250356382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_19
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 339
+        width: 106
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4dca5bf9fbf8bc80800000000000000
+      internalID: -8306612461602419381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_20
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 434
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f98d88690f11d20800000000000000
+      internalID: 3247641335642496781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_21
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 400
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb3aea3c5c1a2350800000000000000
+      internalID: 5992633436620864435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_22
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 203
+        width: 102
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b01e09be8ff793d0800000000000000
+      internalID: -3199808021768302416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_23
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 210
+        width: 92
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a820ace2334bbaa80800000000000000
+      internalID: -8454465743536651638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_24
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 223
+        width: 92
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3032d82335d84dee0800000000000000
+      internalID: -1237208609150131453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_25
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 247
+        width: 90
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dabe6c3848ac6a70800000000000000
+      internalID: 8821610798316960469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_26
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 210
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a8b8edd1d15deb0800000000000000
+      internalID: -4695815022338930038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_27
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 214
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659d5acca6cf3ff10800000000000000
+      internalID: 2302461370146609494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_28
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 110
+        width: 82
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f227507046abea970800000000000000
+      internalID: 8768150463314227759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_29
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 163
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bf063b1bd70c9b0800000000000000
+      internalID: -5061907778992276628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_30
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 109
+        width: 52
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c27eb0f21c37c10800000000000000
+      internalID: 2050194663191030903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_31
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 109
+        width: 96
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cecdb8bb09cd3e510800000000000000
+      internalID: 1577346808689712364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_32
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 110
+        width: 92
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ed7b213fd8779b0800000000000000
+      internalID: -5082437579333706228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_33
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 106
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5969b7733d20dd4f0800000000000000
+      internalID: -802482052409878891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_34
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 8
+        width: 580
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a53ded82c8676410800000000000000
+      internalID: 1470258988173833636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_home_35
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 2
+        width: 57
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff76a04d162cc89a0800000000000000
+      internalID: -6229390459135170561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Anim_girl_home_0: 7870450838716848203
+      Anim_girl_home_1: 6848947569309991494
+      Anim_girl_home_10: -2450850861331583040
+      Anim_girl_home_11: -8396463878684028020
+      Anim_girl_home_12: 7441528558884900399
+      Anim_girl_home_13: -662825713093181223
+      Anim_girl_home_14: 7166543261475683114
+      Anim_girl_home_15: -6615721494649064930
+      Anim_girl_home_16: 9223001907669312771
+      Anim_girl_home_17: 4383681873399706139
+      Anim_girl_home_18: 3871060018250356382
+      Anim_girl_home_19: -8306612461602419381
+      Anim_girl_home_2: 3458436285403909652
+      Anim_girl_home_20: 3247641335642496781
+      Anim_girl_home_21: 5992633436620864435
+      Anim_girl_home_22: -3199808021768302416
+      Anim_girl_home_23: -8454465743536651638
+      Anim_girl_home_24: -1237208609150131453
+      Anim_girl_home_25: 8821610798316960469
+      Anim_girl_home_26: -4695815022338930038
+      Anim_girl_home_27: 2302461370146609494
+      Anim_girl_home_28: 8768150463314227759
+      Anim_girl_home_29: -5061907778992276628
+      Anim_girl_home_3: 1631351854822397104
+      Anim_girl_home_30: 2050194663191030903
+      Anim_girl_home_31: 1577346808689712364
+      Anim_girl_home_32: -5082437579333706228
+      Anim_girl_home_33: -802482052409878891
+      Anim_girl_home_34: 1470258988173833636
+      Anim_girl_home_35: -6229390459135170561
+      Anim_girl_home_4: 8769569520650625130
+      Anim_girl_home_5: -7178495596864520652
+      Anim_girl_home_6: -1621749764054872506
+      Anim_girl_home_7: 6188878934251777521
+      Anim_girl_home_8: 3755870896375023881
+      Anim_girl_home_9: 6817880933737543307
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

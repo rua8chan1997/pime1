@@ -1,0 +1,6 @@
+Box_back.png
+size:168,120
+filter:Linear,Linear
+pma:true
+Bottom
+bounds:2,2,162,113

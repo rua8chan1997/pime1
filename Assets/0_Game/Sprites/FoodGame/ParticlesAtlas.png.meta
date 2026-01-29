@@ -1,0 +1,1001 @@
+fileFormatVersion: 2
+guid: 42231f62b8e60ac4ebafce2f80e590ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9186017396042047603
+    second: ParticlesAtlas_0
+  - first:
+      213: -2889402081936014056
+    second: ParticlesAtlas_1
+  - first:
+      213: -5275093752556624879
+    second: ParticlesAtlas_2
+  - first:
+      213: -8353984614747717984
+    second: ParticlesAtlas_3
+  - first:
+      213: -8052314823708702294
+    second: ParticlesAtlas_4
+  - first:
+      213: -5425554182366562196
+    second: ParticlesAtlas_5
+  - first:
+      213: 3551040877643395084
+    second: ParticlesAtlas_6
+  - first:
+      213: -5880810479418957271
+    second: ParticlesAtlas_7
+  - first:
+      213: -1298614738779106730
+    second: ParticlesAtlas_8
+  - first:
+      213: 4918818832367389980
+    second: ParticlesAtlas_9
+  - first:
+      213: 1180565828934755398
+    second: ParticlesAtlas_10
+  - first:
+      213: 6977269313793019017
+    second: ParticlesAtlas_11
+  - first:
+      213: -5693324302639514947
+    second: ParticlesAtlas_12
+  - first:
+      213: -1481459832210686394
+    second: ParticlesAtlas_13
+  - first:
+      213: -6017568831135402329
+    second: ParticlesAtlas_14
+  - first:
+      213: -8982854804003413862
+    second: ParticlesAtlas_15
+  - first:
+      213: 511335361376754847
+    second: ParticlesAtlas_16
+  - first:
+      213: 5304413027116227617
+    second: ParticlesAtlas_17
+  - first:
+      213: 396983262509455258
+    second: ParticlesAtlas_18
+  - first:
+      213: -3518265817708355221
+    second: ParticlesAtlas_19
+  - first:
+      213: 5373711655930432859
+    second: ParticlesAtlas_20
+  - first:
+      213: -824158454732844326
+    second: ParticlesAtlas_21
+  - first:
+      213: 5478171955382697563
+    second: ParticlesAtlas_22
+  - first:
+      213: 9126020826226455983
+    second: ParticlesAtlas_23
+  - first:
+      213: 4719197053629659385
+    second: ParticlesAtlas_24
+  - first:
+      213: -3423234137454431347
+    second: ParticlesAtlas_25
+  - first:
+      213: 5489959460726807951
+    second: ParticlesAtlas_26
+  - first:
+      213: -2198087734826921466
+    second: ParticlesAtlas_27
+  - first:
+      213: 287244201648891562
+    second: ParticlesAtlas_28
+  - first:
+      213: -4180889940360606444
+    second: ParticlesAtlas_29
+  - first:
+      213: 5610202535353351978
+    second: ParticlesAtlas_30
+  - first:
+      213: 1960435371447394244
+    second: ParticlesAtlas_31
+  - first:
+      213: 8523690610200273377
+    second: ParticlesAtlas_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ParticlesAtlas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 956
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37025afe62a4b7f70800000000000000
+      internalID: 9186017396042047603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1001
+        width: 6
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8150eec7d18c6e7d0800000000000000
+      internalID: -2889402081936014056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_2
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 916
+        width: 166
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114eaf14e2a1bc6b0800000000000000
+      internalID: -5275093752556624879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_3
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 959
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae32e2114fa01c80800000000000000
+      internalID: -8353984614747717984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_4
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 968
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa90b31b45e604090800000000000000
+      internalID: -8052314823708702294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_5
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 486
+        width: 760
+        height: 505
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68f76a873f84b4b0800000000000000
+      internalID: -5425554182366562196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_6
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 958
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0073de2dd4d74130800000000000000
+      internalID: 3551040877643395084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_7
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 977
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922a6ded60a236ea0800000000000000
+      internalID: -5880810479418957271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_8
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 984
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6521cf286c46afde0800000000000000
+      internalID: -1298614738779106730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_9
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 959
+        width: 7
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d82c1caa7234440800000000000000
+      internalID: 4918818832367389980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_10
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 959
+        width: 6
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644ee93dd56326010800000000000000
+      internalID: 1180565828934755398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_11
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 959
+        width: 7
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ccdd6497d34d060800000000000000
+      internalID: 6977269313793019017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_12
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 966
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbab21616bf3df0b0800000000000000
+      internalID: -5693324302639514947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_13
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 972
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e7218b12cc07be0800000000000000
+      internalID: -1481459832210686394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 751
+        width: 258
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a636b0d70d4d7ca0800000000000000
+      internalID: -6017568831135402329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_15
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 913
+        width: 29
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a902772262d765380800000000000000
+      internalID: -8982854804003413862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_16
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 785
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c15ff4dc0a81700800000000000000
+      internalID: 511335361376754847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 515
+        width: 241
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c973f4b8f0d9940800000000000000
+      internalID: 5304413027116227617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_18
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 749
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97d6a78c2e528500800000000000000
+      internalID: 396983262509455258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_19
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 719
+        width: 13
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61281e11eb9c2fc0800000000000000
+      internalID: -3518265817708355221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_20
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 707
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d0c19a742439a40800000000000000
+      internalID: 5373711655930432859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_21
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 713
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2930380400094f0800000000000000
+      internalID: -824158454732844326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_22
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 591
+        width: 50
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5eb71b6e50660c40800000000000000
+      internalID: 5478171955382697563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_23
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 631
+        width: 74
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa57b08f69326ae70800000000000000
+      internalID: 9126020826226455983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_24
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 611
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f87aa687b4fd7140800000000000000
+      internalID: 4719197053629659385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_25
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 569
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83b90660ba3e70d0800000000000000
+      internalID: -3423234137454431347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_26
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 3
+        width: 507
+        height: 514
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d9aefda01403c40800000000000000
+      internalID: 5489959460726807951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_27
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 0
+        width: 480
+        height: 528
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6029f74e9d2de71e0800000000000000
+      internalID: -2198087734826921466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_28
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 371
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6a21b541f7cf300800000000000000
+      internalID: 287244201648891562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_29
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 300
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d4dc320ce7af5c0800000000000000
+      internalID: -4180889940360606444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_30
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 47
+        width: 32
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f7bb55b717bdd40800000000000000
+      internalID: 5610202535353351978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_31
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 35
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf9b30659dd43b10800000000000000
+      internalID: 1960435371447394244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ParticlesAtlas_32
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 0
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1e154137b3a4670800000000000000
+      internalID: 8523690610200273377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ParticlesAtlas_0: 9186017396042047603
+      ParticlesAtlas_1: -2889402081936014056
+      ParticlesAtlas_10: 1180565828934755398
+      ParticlesAtlas_11: 6977269313793019017
+      ParticlesAtlas_12: -5693324302639514947
+      ParticlesAtlas_13: -1481459832210686394
+      ParticlesAtlas_14: -6017568831135402329
+      ParticlesAtlas_15: -8982854804003413862
+      ParticlesAtlas_16: 511335361376754847
+      ParticlesAtlas_17: 5304413027116227617
+      ParticlesAtlas_18: 396983262509455258
+      ParticlesAtlas_19: -3518265817708355221
+      ParticlesAtlas_2: -5275093752556624879
+      ParticlesAtlas_20: 5373711655930432859
+      ParticlesAtlas_21: -824158454732844326
+      ParticlesAtlas_22: 5478171955382697563
+      ParticlesAtlas_23: 9126020826226455983
+      ParticlesAtlas_24: 4719197053629659385
+      ParticlesAtlas_25: -3423234137454431347
+      ParticlesAtlas_26: 5489959460726807951
+      ParticlesAtlas_27: -2198087734826921466
+      ParticlesAtlas_28: 287244201648891562
+      ParticlesAtlas_29: -4180889940360606444
+      ParticlesAtlas_3: -8353984614747717984
+      ParticlesAtlas_30: 5610202535353351978
+      ParticlesAtlas_31: 1960435371447394244
+      ParticlesAtlas_32: 8523690610200273377
+      ParticlesAtlas_4: -8052314823708702294
+      ParticlesAtlas_5: -5425554182366562196
+      ParticlesAtlas_6: 3551040877643395084
+      ParticlesAtlas_7: -5880810479418957271
+      ParticlesAtlas_8: -1298614738779106730
+      ParticlesAtlas_9: 4918818832367389980
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

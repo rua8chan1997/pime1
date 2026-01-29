@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52dbd427e5bd4a15b458fce0d0564208, type: 3}
+  m_Name: SO_FCM_Shop_Config
+  m_EditorClassIdentifier: 
+  shopConfig:
+    elementConfigs:
+    - idPack: Coin_1_99
+      type: 4
+      priority: 1
+    - idPack: Coin_4_99
+      type: 4
+      priority: 2
+    - idPack: Coin_9_99
+      type: 4
+      priority: 3
+    - idPack: Coin_24_99
+      type: 4
+      priority: 4
+    - idPack: Coin_49_99
+      type: 4
+      priority: 5
+    - idPack: Coin_99_99
+      type: 4
+      priority: 6
+    - idPack: Remove_ADS
+      type: 2
+      priority: 1
+    - idPack: Remove_ADS_Bundle
+      type: 2
+      priority: 2
+    - idPack: Starter_Pack
+      type: 2
+      priority: 3
+    - idPack: S_Bundle
+      type: 3
+      priority: 1
+    - idPack: M_Bundle
+      type: 3
+      priority: 2
+    - idPack: L_Bundle
+      type: 3
+      priority: 3
+    - idPack: XL_Bundle
+      type: 3
+      priority: 4
+  miniShopConfig:
+    elementConfigs:
+    - idPack: XL_Bundle
+      position: 1
+      priority: 1
+    - idPack: L_Bundle
+      position: 2
+      priority: 1
+    - idPack: M_Bundle
+      position: 2
+      priority: 2
+    - idPack: Coin_49_99
+      position: 3
+      priority: 1
+    - idPack: Coin_99_99
+      position: 4
+      priority: 1

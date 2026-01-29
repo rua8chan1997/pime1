@@ -1,0 +1,60 @@
+{
+"skeleton": { "hash": "+v7J0r3bdWw", "spine": "4.2.43", "images": "C:/Users/spine/Desktop/LucNN/foodie jam/VFX/export/New Folder (2)", "audio": "./audio" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone6", "parent": "root", "x": 0.42, "y": 51.52 }
+],
+"slots": [
+	{ "name": "Bottom", "bone": "bone6", "attachment": "Bottom" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"Bottom": {
+				"Bottom": { "x": -1.64, "y": 2.86, "width": 162, "height": 113 }
+			}
+		}
+	}
+],
+"animations": {
+	"close": {
+		"bones": {
+			"bone6": {
+				"translate": [
+					{
+						"time": 0.1667,
+						"curve": [ 0.189, 0, 0.211, 0, 0.189, -2.55, 0.211, -7.65 ]
+					},
+					{
+						"time": 0.2333,
+						"y": -7.65,
+						"curve": [ 0.267, 0, 0.3, 0, 0.267, -7.65, 0.3, -2.55 ]
+					},
+					{ "time": 0.3333 }
+				],
+				"scale": [
+					{
+						"time": 0.1667,
+						"curve": [ 0.189, 1.005, 0.211, 1.016, 0.189, 0.943, 0.211, 0.83 ]
+					},
+					{
+						"time": 0.2333,
+						"x": 1.016,
+						"y": 0.83,
+						"curve": [ 0.267, 1.016, 0.3, 0.89, 0.267, 0.83, 0.3, 1.059 ]
+					},
+					{
+						"time": 0.3333,
+						"x": 0.89,
+						"y": 1.059,
+						"curve": [ 0.378, 0.89, 0.422, 0.963, 0.378, 1.059, 0.422, 1.02 ]
+					},
+					{ "time": 0.4667 }
+				]
+			}
+		}
+	},
+	"idle": {}
+}
+}

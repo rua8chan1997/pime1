@@ -1,0 +1,21 @@
+Anim_fridge.png
+size:1908,1560
+filter:Linear,Linear
+pma:true
+Base fridge
+bounds:2,555,956,1003
+Close
+bounds:960,731,827,946
+rotate:90
+Open
+bounds:2,140,413,846
+rotate:90
+Shape 2 copy 2
+bounds:960,2,727,374
+rotate:90
+Shape 2 copy 3
+bounds:1336,3,726,374
+rotate:90
+Shape 2 copy
+bounds:1336,3,726,374
+rotate:90

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebf6dcf9b152a2b489b28921bce6b722, type: 3}
+  m_Name: SO_UI_RewardConfig
+  m_EditorClassIdentifier: 
+  prefixRewardTime: unlimited
+  delayNextEntryList: 0.5
+  delayNextEntrySpawn: 0.5
+  delayNextEntryChest: 0.5
+  entryListDelayAcceptFirstContinue: 0.275
+  entryListDurationTweenFadeBackground: 0.25
+  entryListDurationTweenScaleTitle: 0.25
+  entryListDurationTweenScaleDescription: 0.325
+  entryListDurationTweenScaleContinue: 0.325
+  entryListDurationTweenScaleItem: 0.275
+  entryListDelayPoolEachItem: 0.05
+  entryChestDurationJump: 0.675
+  entryChestHeightJump: 500
+  entryChestDurationTweenScale: 0.55
+  entryChestDelayOpenChest: 0.5
+  entryChestDurationMoveItem: 0.5
+  entryChestDurationTweenScaleItem: 0.275
+  entryChestDelayPoolEachItem: 0.05
+  entrySpawnPositionRangeX: {x: -125, y: 125}
+  entrySpawnPositionRangeY: {x: -50, y: 100}
+  entrySpawnDurationTweenScaleItem: 0.275
+  entrySpawnValueRelativeMoveYItem: 200
+  entrySpawnDurationTweenMoveYItem: 0.275
+  entrySpawnDelayTweenMoveYItem: 0.275
+  entrySpawnDelayPoolEachItem: 0.05

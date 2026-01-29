@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4f942e3f8cde3e4a986f78471b4d53c, type: 3}
+  m_Name: GrillVisuals
+  m_EditorClassIdentifier: 
+  grillVisuals:
+  - type: 0
+    sprite: {fileID: -8450079263253097588, guid: ca27ceb6f5190174a873cdd26d238581, type: 3}
+  - type: 4
+    sprite: {fileID: -7208712647034723391, guid: bbd3550d2aaabaa438041e8d0c6129ed, type: 3}
+  - type: 10
+    sprite: {fileID: 3453701170885808975, guid: a075b52622a1d0b4d97fe5eb31ee31ac, type: 3}
+  - type: 11
+    sprite: {fileID: 6803873404882588446, guid: 45f5c2cc6d4afce44a7c3fce1b3f97e1, type: 3}
+  - type: 8
+    sprite: {fileID: 8082106558652878448, guid: 9c9da9d6688020a4587e67a8c85c9fbb, type: 3}
+  - type: 3
+    sprite: {fileID: 115676443287219715, guid: e53bb21782dd0b14d9c9f039ea0355c5, type: 3}
+  - type: 2
+    sprite: {fileID: -8605074355477310412, guid: 4e7f1f6fce96b0f4dac69da9bf375a8f, type: 3}
+  - type: 9
+    sprite: {fileID: 3193272900438596706, guid: 4715aae91c56fba42bc9fb9af216cdf2, type: 3}

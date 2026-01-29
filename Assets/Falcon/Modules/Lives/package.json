@@ -1,0 +1,14 @@
+{
+  "name": "falcon.modules.lives",
+  "displayName": "Lives System",
+  "version": "1.0.26",
+  "unity": "6000.0",
+  "description": "Xử lý Lives",
+  "author": {
+    "name": "VietHQ",
+    "email": "viethq@falcongames.com"
+  },
+  "dependencies": {
+    "falcon.helpers.configimporter.editor": "1.0.10"
+  }
+}

@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: a66c9e05f48d0b944983286538498232
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2707541041894610959
+    second: Anim_girl_happy_0
+  - first:
+      213: -132841103331411380
+    second: Anim_girl_happy_1
+  - first:
+      213: 5717564695594215973
+    second: Anim_girl_happy_2
+  - first:
+      213: 6846019985167446445
+    second: Anim_girl_happy_3
+  - first:
+      213: 2100711577256050153
+    second: Anim_girl_happy_4
+  - first:
+      213: 4557635116151166672
+    second: Anim_girl_happy_5
+  - first:
+      213: 1206333593450860335
+    second: Anim_girl_happy_6
+  - first:
+      213: -6453180880970917580
+    second: Anim_girl_happy_7
+  - first:
+      213: -6605683425531203726
+    second: Anim_girl_happy_8
+  - first:
+      213: 7814276063906801449
+    second: Anim_girl_happy_9
+  - first:
+      213: -820761751601836672
+    second: Anim_girl_happy_10
+  - first:
+      213: -3093727551691193846
+    second: Anim_girl_happy_11
+  - first:
+      213: -7087370633623338804
+    second: Anim_girl_happy_12
+  - first:
+      213: 4647560595907136397
+    second: Anim_girl_happy_13
+  - first:
+      213: -5591958691810967146
+    second: Anim_girl_happy_14
+  - first:
+      213: -3479398284778684897
+    second: Anim_girl_happy_15
+  - first:
+      213: -3590245746721511714
+    second: Anim_girl_happy_16
+  - first:
+      213: -5757240865885958466
+    second: Anim_girl_happy_17
+  - first:
+      213: 1401836244661121217
+    second: Anim_girl_happy_18
+  - first:
+      213: 6683142407076925956
+    second: Anim_girl_happy_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Anim_girl_happy_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 180
+        width: 137
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7a41f74c1ec6ad0800000000000000
+      internalID: -2707541041894610959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_1
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 176
+        width: 118
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a3c5868bd082ef0800000000000000
+      internalID: -132841103331411380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_2
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 173
+        width: 82
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a25353cced85f40800000000000000
+      internalID: 5717564695594215973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_3
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 235
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1712d97e2f10f50800000000000000
+      internalID: 6846019985167446445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_4
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 235
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9edb5e9ac0a372d10800000000000000
+      internalID: 2100711577256050153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_5
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 234
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d65902adf8ff3f30800000000000000
+      internalID: 4557635116151166672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_6
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 166
+        width: 62
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f42460302cdb010800000000000000
+      internalID: 1206333593450860335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_7
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 199
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439d26edd22b176a0800000000000000
+      internalID: -6453180880970917580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 7
+        width: 102
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27fe6824ce5e354a0800000000000000
+      internalID: -6605683425531203726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_9
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 157
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927a006ada2e17c60800000000000000
+      internalID: 7814276063906801449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_10
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 153
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d8b8619811c94f0800000000000000
+      internalID: -820761751601836672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_11
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 153
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a028b99de2fd015d0800000000000000
+      internalID: -3093727551691193846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_12
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 119
+        width: 96
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0885f85f994ad90800000000000000
+      internalID: -7087370633623338804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_13
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 166
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bc527fcb37f7040800000000000000
+      internalID: 4647560595907136397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_14
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 6
+        width: 119
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69103ff723f5562b0800000000000000
+      internalID: -5591958691810967146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_15
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 8
+        width: 59
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1eb9a3d1b1b6bfc0800000000000000
+      internalID: -3479398284778684897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_16
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 113
+        width: 79
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6ae4ae382ec2ec0800000000000000
+      internalID: -3590245746721511714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_17
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 4
+        width: 57
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe41868feb2a10b0800000000000000
+      internalID: -5757240865885958466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_18
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 4
+        width: 48
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c03b4423a2547310800000000000000
+      internalID: 1401836244661121217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_girl_happy_19
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 13
+        width: 38
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4025b254c9a4fbc50800000000000000
+      internalID: 6683142407076925956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Anim_girl_happy_0: -2707541041894610959
+      Anim_girl_happy_1: -132841103331411380
+      Anim_girl_happy_10: -820761751601836672
+      Anim_girl_happy_11: -3093727551691193846
+      Anim_girl_happy_12: -7087370633623338804
+      Anim_girl_happy_13: 4647560595907136397
+      Anim_girl_happy_14: -5591958691810967146
+      Anim_girl_happy_15: -3479398284778684897
+      Anim_girl_happy_16: -3590245746721511714
+      Anim_girl_happy_17: -5757240865885958466
+      Anim_girl_happy_18: 1401836244661121217
+      Anim_girl_happy_19: 6683142407076925956
+      Anim_girl_happy_2: 5717564695594215973
+      Anim_girl_happy_3: 6846019985167446445
+      Anim_girl_happy_4: 2100711577256050153
+      Anim_girl_happy_5: 4557635116151166672
+      Anim_girl_happy_6: 1206333593450860335
+      Anim_girl_happy_7: -6453180880970917580
+      Anim_girl_happy_8: -6605683425531203726
+      Anim_girl_happy_9: 7814276063906801449
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

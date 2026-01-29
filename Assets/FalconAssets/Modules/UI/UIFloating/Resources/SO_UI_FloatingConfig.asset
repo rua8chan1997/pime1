@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a4d6c54cffde3e4c921a8b972b40cb4, type: 3}
+  m_Name: SO_UI_FloatingConfig
+  m_EditorClassIdentifier: 
+  limitNumberSpawnItem: 10
+  limitSpawnChangeMoveType: 10
+  durationSpawnEachItemStraight: 0.075
+  rdOffsetPosStartXStraight: {x: -25, y: 25}
+  rdOffsetPosStartYStraight: {x: -35, y: 15}
+  easeMoveStraight:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 2
+      outSlope: 2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  durationMoveStraight: {x: 0.6, y: 0.7}
+  delayMoveStraight: 0.15
+  durationSpawnEachItemCurve: 0.15
+  rdOffsetPosStartXCurve: {x: -100, y: 100}
+  rdOffsetPosStartYCurve: {x: 90, y: -20}
+  easeOffsetMoveStartCurve: 4
+  durationOffsetStartCurve: 0.275
+  delayBeforeMoveCurve: 0.425
+  useIndexItemForDelayBeforeMoveCurve: 0
+  easeMoveCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 2
+      outSlope: 2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  durationMoveCurve: {x: 0.775, y: 1.025}
+  directionCurve: 2
+  curveHeight: 200

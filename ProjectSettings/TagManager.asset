@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - GrillBoard
+  - FoodItem
+  - UICamera
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Grill
+  - Water
+  - UI
+  - FoodItem
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Item
+    uniqueID: 2050531613
+    locked: 0
+  - name: SlotUI
+    uniqueID: 4048991975
+    locked: 0
+  - name: CollectedItem
+    uniqueID: 2935536389
+    locked: 0
+  - name: ItemHighlight
+    uniqueID: 1642100915
+    locked: 0
+  - name: MainUI
+    uniqueID: 3414498769
+    locked: 0
+  - name: FrontUI
+    uniqueID: 2069324567
+    locked: 0
+  m_RenderingLayers:
+  - Default

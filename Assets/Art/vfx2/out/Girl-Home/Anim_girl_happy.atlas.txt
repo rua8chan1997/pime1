@@ -1,0 +1,53 @@
+Anim_girl_happy.png
+size:472,272
+filter:Linear,Linear
+pma:true
+13 copy
+bounds:239,154,64,114
+6 copy 2
+bounds:305,166,61,102
+EYey2
+bounds:418,75,31,28
+rotate:90
+Eyebrow1
+bounds:147,100,28,19
+Eyebrow2
+bounds:177,100,25,19
+Eyewhite1
+bounds:354,2,35,35
+Eyewhite2
+bounds:391,4,33,33
+Hair front
+bounds:2,94,174,110
+rotate:90
+Skewer
+bounds:239,101,51,96
+rotate:90
+arm1
+bounds:418,178,90,49
+rotate:90
+arm2
+bounds:337,108,92,56
+body
+bounds:141,3,92,127
+rotate:90
+eye1
+bounds:426,9,23,29
+eye2
+bounds:114,97,22,31
+rotate:90
+hair back
+bounds:354,39,62,67
+hat
+bounds:2,4,137,88
+head
+bounds:114,121,147,123
+rotate:90
+leg1
+bounds:270,12,87,82
+rotate:90
+leg2
+bounds:368,176,48,92
+mouth
+bounds:418,40,33,26
+rotate:90

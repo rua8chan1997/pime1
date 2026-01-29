@@ -1,0 +1,6 @@
+gray.png
+size:716,192
+filter:Linear,Linear
+pma:true
+Gray ribbon
+bounds:2,2,712,188

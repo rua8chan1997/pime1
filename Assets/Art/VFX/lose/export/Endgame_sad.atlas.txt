@@ -1,0 +1,70 @@
+Endgame_sad.png
+size:744,744
+filter:Linear,Linear
+pma:true
+1
+bounds:169,41,8,65
+offsets:1,1,10,67
+rotate:90
+2
+bounds:690,554,8,78
+offsets:1,1,10,80
+3
+bounds:71,41,8,96
+offsets:1,1,10,98
+rotate:90
+3 arm1
+bounds:456,40,78,92
+rotate:90
+3 arm2
+bounds:588,116,76,95
+rotate:90
+3 body
+bounds:456,120,130,175
+3 hand1
+bounds:690,690,52,52
+offsets:1,1,54,54
+3 hand2
+bounds:690,634,51,54
+offsets:1,1,53,56
+3 leg1
+bounds:685,114,54,78
+3 leg2
+bounds:587,60,54,73
+rotate:90
+4
+bounds:71,31,8,72
+offsets:1,1,10,74
+rotate:90
+Group 1
+bounds:546,315,184,177
+offsets:1,1,186,179
+rotate:90
+Shape 37
+bounds:2,9,40,67
+offsets:1,1,42,69
+rotate:90
+Shape 37 copy
+bounds:550,52,35,66
+offsets:1,1,37,68
+eye1
+bounds:700,614,38,18
+offsets:1,1,40,20
+eye2
+bounds:662,68,46,20
+offsets:1,1,48,22
+rotate:90
+hair
+bounds:546,501,241,142
+offsets:1,1,243,144
+rotate:90
+sd1
+bounds:456,297,445,88
+offsets:1,1,447,90
+rotate:90
+sd2
+bounds:2,51,452,691
+offsets:1,1,454,693
+skewer 1
+bounds:588,194,135,119
+offsets:1,1,137,121

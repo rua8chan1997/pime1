@@ -1,0 +1,16 @@
+{
+  "name": "falcon.modules.core.remoteconfig",
+  "displayName": "Remote Config Module",
+  "version": "1.1.1",
+  "unity": "6000.0",
+  "description": "Handles remote configs and ab testing in project",
+  "author": {
+    "name": "leehuyyhoangg",
+    "email": "hoanglh@falcongames.com"
+  },
+  "dependencies": {
+    "falcon.helpers.freflection": "1.0.5",
+    "falcon.modules.core.saveload": "1.0.7",
+    "falcon.helpers.devkit": "1.2.4"
+  }
+}

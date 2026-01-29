@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4848e67aa7a96804a8baa5649bdc6412, type: 3}
+  m_Name: SO_FCM_ResourceConfigDatabase
+  m_EditorClassIdentifier: 
+  configs:
+  - id: live_amount
+    name: live_amount
+    iconSmall: {fileID: 0}
+    iconLarge: {fileID: 0}
+  - id: unlimited_live
+    name: unlimited_live
+    iconSmall: {fileID: 21300000, guid: 904fd4e58d3b2c548ab42f7e45dc3263, type: 3}
+    iconLarge: {fileID: 21300000, guid: 904fd4e58d3b2c548ab42f7e45dc3263, type: 3}
+  - id: live_newcf_max
+    name: live_newcf_max
+    iconSmall: {fileID: 0}
+    iconLarge: {fileID: 0}
+  - id: live_newcf_regen_amount
+    name: live_newcf_regen_amount
+    iconSmall: {fileID: 0}
+    iconLarge: {fileID: 0}
+  - id: live_newcf_regen_interval_seconds
+    name: live_newcf_regen_interval_seconds
+    iconSmall: {fileID: 0}
+    iconLarge: {fileID: 0}
+  - id: live_newcf_stamina_per_use
+    name: live_newcf_stamina_per_use
+    iconSmall: {fileID: 0}
+    iconLarge: {fileID: 0}
+  - id: star
+    name: star
+    iconSmall: {fileID: 5199979006384268662, guid: c1d8e4f0c7b8655429e71c738a471697, type: 3}
+    iconLarge: {fileID: 21300000, guid: adb859dea1e23544294506bed86f927f, type: 3}
+  - id: Gold
+    name: Gold
+    iconSmall: {fileID: 21300000, guid: 9ae117295a24cf742bcdf500b88c3aca, type: 3}
+    iconLarge: {fileID: 21300000, guid: 3d5cefa061ddd484887c3785e7cd109f, type: 3}
+  - id: BoosterShuffle
+    name: BoosterShuffle
+    iconSmall: {fileID: 21300000, guid: 82ae6cd553e93bb4a853df28913f5e76, type: 3}
+    iconLarge: {fileID: 21300000, guid: 82ae6cd553e93bb4a853df28913f5e76, type: 3}
+  - id: BoosterShovel
+    name: BoosterShovel
+    iconSmall: {fileID: 21300000, guid: 63321ad6b3697f449a62e6a4b244e75e, type: 3}
+    iconLarge: {fileID: 21300000, guid: 63321ad6b3697f449a62e6a4b244e75e, type: 3}
+  - id: BoosterFridge
+    name: BoosterFridge
+    iconSmall: {fileID: 21300000, guid: ec1ff08a664c32144857ca0ad30fdfe5, type: 3}
+    iconLarge: {fileID: 21300000, guid: ec1ff08a664c32144857ca0ad30fdfe5, type: 3}
+  - id: BoosterAddPlate
+    name: BoosterAddPlate
+    iconSmall: {fileID: 21300000, guid: 944ec680bd3c2bd4489634baffcfd297, type: 3}
+    iconLarge: {fileID: 21300000, guid: 944ec680bd3c2bd4489634baffcfd297, type: 3}
+  - id: PreBoosterHammer
+    name: PreBoosterHammer
+    iconSmall: {fileID: 21300000, guid: 7fba075154e9602468b5b9713047530c, type: 3}
+    iconLarge: {fileID: 21300000, guid: 7fba075154e9602468b5b9713047530c, type: 3}
+  - id: PreBoosterMagicWand
+    name: PreBoosterMagicWand
+    iconSmall: {fileID: 21300000, guid: 117f6b230ba16f94ba45c89c07b31b94, type: 3}
+    iconLarge: {fileID: 21300000, guid: 117f6b230ba16f94ba45c89c07b31b94, type: 3}
+  - id: gold
+    name: gold
+    iconSmall: {fileID: 0}
+    iconLarge: {fileID: 0}

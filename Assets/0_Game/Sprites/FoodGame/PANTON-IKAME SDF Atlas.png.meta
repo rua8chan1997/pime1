@@ -1,0 +1,4667 @@
+fileFormatVersion: 2
+guid: 5af7bf442a5c2fa45975e17f1a2249a2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8345662018310084747
+    second: PANTON-IKAME SDF Atlas_0
+  - first:
+      213: -8196255290287178555
+    second: PANTON-IKAME SDF Atlas_1
+  - first:
+      213: 8593866431805069750
+    second: PANTON-IKAME SDF Atlas_2
+  - first:
+      213: 1860868233003136669
+    second: PANTON-IKAME SDF Atlas_3
+  - first:
+      213: -1285148528658468047
+    second: PANTON-IKAME SDF Atlas_4
+  - first:
+      213: 352912347809257351
+    second: PANTON-IKAME SDF Atlas_5
+  - first:
+      213: -3613957767312000457
+    second: PANTON-IKAME SDF Atlas_6
+  - first:
+      213: -1336331302006707030
+    second: PANTON-IKAME SDF Atlas_7
+  - first:
+      213: -7490044492741911875
+    second: PANTON-IKAME SDF Atlas_8
+  - first:
+      213: 8740406909012132032
+    second: PANTON-IKAME SDF Atlas_9
+  - first:
+      213: -496950272459070259
+    second: PANTON-IKAME SDF Atlas_10
+  - first:
+      213: 8748574709480948116
+    second: PANTON-IKAME SDF Atlas_11
+  - first:
+      213: -6505646302162557636
+    second: PANTON-IKAME SDF Atlas_12
+  - first:
+      213: 1525474344362597022
+    second: PANTON-IKAME SDF Atlas_13
+  - first:
+      213: 4926714023667616603
+    second: PANTON-IKAME SDF Atlas_14
+  - first:
+      213: -5228363776654535457
+    second: PANTON-IKAME SDF Atlas_15
+  - first:
+      213: 6706538421058175539
+    second: PANTON-IKAME SDF Atlas_16
+  - first:
+      213: 7956044911023502676
+    second: PANTON-IKAME SDF Atlas_17
+  - first:
+      213: 4340170582121247099
+    second: PANTON-IKAME SDF Atlas_18
+  - first:
+      213: 2046712234845609345
+    second: PANTON-IKAME SDF Atlas_19
+  - first:
+      213: 2951698500826850799
+    second: PANTON-IKAME SDF Atlas_20
+  - first:
+      213: 2832933219445531500
+    second: PANTON-IKAME SDF Atlas_21
+  - first:
+      213: 2035642204898666182
+    second: PANTON-IKAME SDF Atlas_22
+  - first:
+      213: -4359602696842357503
+    second: PANTON-IKAME SDF Atlas_23
+  - first:
+      213: -2809582150524254864
+    second: PANTON-IKAME SDF Atlas_24
+  - first:
+      213: 4893404796638824132
+    second: PANTON-IKAME SDF Atlas_25
+  - first:
+      213: 425334334820493805
+    second: PANTON-IKAME SDF Atlas_26
+  - first:
+      213: -8329116041191087773
+    second: PANTON-IKAME SDF Atlas_27
+  - first:
+      213: -7442998407380283846
+    second: PANTON-IKAME SDF Atlas_28
+  - first:
+      213: -6316482880715866244
+    second: PANTON-IKAME SDF Atlas_29
+  - first:
+      213: 5449205176740334666
+    second: PANTON-IKAME SDF Atlas_30
+  - first:
+      213: 8140719688114463089
+    second: PANTON-IKAME SDF Atlas_31
+  - first:
+      213: 1545946016122063255
+    second: PANTON-IKAME SDF Atlas_32
+  - first:
+      213: 7341565766613109140
+    second: PANTON-IKAME SDF Atlas_33
+  - first:
+      213: -868629144927303809
+    second: PANTON-IKAME SDF Atlas_34
+  - first:
+      213: -7761182188504856443
+    second: PANTON-IKAME SDF Atlas_35
+  - first:
+      213: 621476867601281585
+    second: PANTON-IKAME SDF Atlas_36
+  - first:
+      213: -3275132461376817938
+    second: PANTON-IKAME SDF Atlas_37
+  - first:
+      213: 461766415905415671
+    second: PANTON-IKAME SDF Atlas_38
+  - first:
+      213: 7095308425740574971
+    second: PANTON-IKAME SDF Atlas_39
+  - first:
+      213: -7668896955601659757
+    second: PANTON-IKAME SDF Atlas_40
+  - first:
+      213: 6570590069962604828
+    second: PANTON-IKAME SDF Atlas_41
+  - first:
+      213: 3936983304238985117
+    second: PANTON-IKAME SDF Atlas_42
+  - first:
+      213: -6160815330410177452
+    second: PANTON-IKAME SDF Atlas_43
+  - first:
+      213: 8002208677777796012
+    second: PANTON-IKAME SDF Atlas_44
+  - first:
+      213: 6098543057386812626
+    second: PANTON-IKAME SDF Atlas_45
+  - first:
+      213: 6726488340027470064
+    second: PANTON-IKAME SDF Atlas_46
+  - first:
+      213: -653748717384522254
+    second: PANTON-IKAME SDF Atlas_47
+  - first:
+      213: -8821470249144994945
+    second: PANTON-IKAME SDF Atlas_48
+  - first:
+      213: -4945838158010429998
+    second: PANTON-IKAME SDF Atlas_49
+  - first:
+      213: -3694084453047759711
+    second: PANTON-IKAME SDF Atlas_50
+  - first:
+      213: -7965749839524409523
+    second: PANTON-IKAME SDF Atlas_51
+  - first:
+      213: 6471623882961510762
+    second: PANTON-IKAME SDF Atlas_52
+  - first:
+      213: -2516941427065229722
+    second: PANTON-IKAME SDF Atlas_53
+  - first:
+      213: -1083469238011536424
+    second: PANTON-IKAME SDF Atlas_54
+  - first:
+      213: -1598580550522345953
+    second: PANTON-IKAME SDF Atlas_55
+  - first:
+      213: -1390055912218816426
+    second: PANTON-IKAME SDF Atlas_56
+  - first:
+      213: 1945351853856231417
+    second: PANTON-IKAME SDF Atlas_57
+  - first:
+      213: 3610332217469036747
+    second: PANTON-IKAME SDF Atlas_58
+  - first:
+      213: 2758949654968693868
+    second: PANTON-IKAME SDF Atlas_59
+  - first:
+      213: -2915248951397555371
+    second: PANTON-IKAME SDF Atlas_60
+  - first:
+      213: 8832339808732793691
+    second: PANTON-IKAME SDF Atlas_61
+  - first:
+      213: -7955054342801177451
+    second: PANTON-IKAME SDF Atlas_62
+  - first:
+      213: 6208032291616053809
+    second: PANTON-IKAME SDF Atlas_63
+  - first:
+      213: 8999745691106679452
+    second: PANTON-IKAME SDF Atlas_64
+  - first:
+      213: -63923138222263712
+    second: PANTON-IKAME SDF Atlas_65
+  - first:
+      213: -5302370547954561088
+    second: PANTON-IKAME SDF Atlas_66
+  - first:
+      213: 3597487353335778484
+    second: PANTON-IKAME SDF Atlas_67
+  - first:
+      213: -1572794961543691679
+    second: PANTON-IKAME SDF Atlas_68
+  - first:
+      213: -198541218547045119
+    second: PANTON-IKAME SDF Atlas_69
+  - first:
+      213: -8374168098064852205
+    second: PANTON-IKAME SDF Atlas_70
+  - first:
+      213: -3029500220462753171
+    second: PANTON-IKAME SDF Atlas_71
+  - first:
+      213: 3081237551033876036
+    second: PANTON-IKAME SDF Atlas_72
+  - first:
+      213: 8702751923967335588
+    second: PANTON-IKAME SDF Atlas_73
+  - first:
+      213: -1041142687346904982
+    second: PANTON-IKAME SDF Atlas_74
+  - first:
+      213: -195202835206896608
+    second: PANTON-IKAME SDF Atlas_75
+  - first:
+      213: -2366748082476040563
+    second: PANTON-IKAME SDF Atlas_76
+  - first:
+      213: -8170721175090487668
+    second: PANTON-IKAME SDF Atlas_77
+  - first:
+      213: 4654458887926750154
+    second: PANTON-IKAME SDF Atlas_78
+  - first:
+      213: -6994539914221550525
+    second: PANTON-IKAME SDF Atlas_79
+  - first:
+      213: -4394224709181310295
+    second: PANTON-IKAME SDF Atlas_80
+  - first:
+      213: -2260660344521497942
+    second: PANTON-IKAME SDF Atlas_81
+  - first:
+      213: -6952159574500555895
+    second: PANTON-IKAME SDF Atlas_82
+  - first:
+      213: -5476750034609625033
+    second: PANTON-IKAME SDF Atlas_83
+  - first:
+      213: 2270299293467864632
+    second: PANTON-IKAME SDF Atlas_84
+  - first:
+      213: 4313857053110193376
+    second: PANTON-IKAME SDF Atlas_85
+  - first:
+      213: -5001875422483658690
+    second: PANTON-IKAME SDF Atlas_86
+  - first:
+      213: 6331492898987523827
+    second: PANTON-IKAME SDF Atlas_87
+  - first:
+      213: -8891568516230758295
+    second: PANTON-IKAME SDF Atlas_88
+  - first:
+      213: -4907867932352296032
+    second: PANTON-IKAME SDF Atlas_89
+  - first:
+      213: -4912062901030297587
+    second: PANTON-IKAME SDF Atlas_90
+  - first:
+      213: -3434947382742601891
+    second: PANTON-IKAME SDF Atlas_91
+  - first:
+      213: 7467247830833101847
+    second: PANTON-IKAME SDF Atlas_92
+  - first:
+      213: 7703457666920765836
+    second: PANTON-IKAME SDF Atlas_93
+  - first:
+      213: 5499354888215044616
+    second: PANTON-IKAME SDF Atlas_94
+  - first:
+      213: -1141596082337578097
+    second: PANTON-IKAME SDF Atlas_95
+  - first:
+      213: -7651955314512753241
+    second: PANTON-IKAME SDF Atlas_96
+  - first:
+      213: 8362312784272287467
+    second: PANTON-IKAME SDF Atlas_97
+  - first:
+      213: -8924021372441105269
+    second: PANTON-IKAME SDF Atlas_98
+  - first:
+      213: -3195180565351336391
+    second: PANTON-IKAME SDF Atlas_99
+  - first:
+      213: -3269407600185179622
+    second: PANTON-IKAME SDF Atlas_100
+  - first:
+      213: -3377293844754853228
+    second: PANTON-IKAME SDF Atlas_101
+  - first:
+      213: 6091033323650798880
+    second: PANTON-IKAME SDF Atlas_102
+  - first:
+      213: -8981205549696945138
+    second: PANTON-IKAME SDF Atlas_103
+  - first:
+      213: -1769220815766901078
+    second: PANTON-IKAME SDF Atlas_104
+  - first:
+      213: 2163506723944024520
+    second: PANTON-IKAME SDF Atlas_105
+  - first:
+      213: 2265638441962796602
+    second: PANTON-IKAME SDF Atlas_106
+  - first:
+      213: 24726287995246435
+    second: PANTON-IKAME SDF Atlas_107
+  - first:
+      213: 5404928588075056422
+    second: PANTON-IKAME SDF Atlas_108
+  - first:
+      213: 4641991808214397336
+    second: PANTON-IKAME SDF Atlas_109
+  - first:
+      213: -3076180499982417895
+    second: PANTON-IKAME SDF Atlas_110
+  - first:
+      213: 1170979814585779185
+    second: PANTON-IKAME SDF Atlas_111
+  - first:
+      213: 7500132825557963453
+    second: PANTON-IKAME SDF Atlas_112
+  - first:
+      213: -2836409845790419139
+    second: PANTON-IKAME SDF Atlas_113
+  - first:
+      213: 7720823130962892817
+    second: PANTON-IKAME SDF Atlas_114
+  - first:
+      213: -9194531730306214502
+    second: PANTON-IKAME SDF Atlas_115
+  - first:
+      213: -1710385640348782091
+    second: PANTON-IKAME SDF Atlas_116
+  - first:
+      213: -2671705386941033263
+    second: PANTON-IKAME SDF Atlas_117
+  - first:
+      213: 6058258648568268339
+    second: PANTON-IKAME SDF Atlas_118
+  - first:
+      213: -6834475301674881508
+    second: PANTON-IKAME SDF Atlas_119
+  - first:
+      213: 2286129202567553675
+    second: PANTON-IKAME SDF Atlas_120
+  - first:
+      213: -8931176580244899577
+    second: PANTON-IKAME SDF Atlas_121
+  - first:
+      213: -3965319600885730138
+    second: PANTON-IKAME SDF Atlas_122
+  - first:
+      213: 3310995621389883107
+    second: PANTON-IKAME SDF Atlas_123
+  - first:
+      213: 3671967221022786504
+    second: PANTON-IKAME SDF Atlas_124
+  - first:
+      213: 1042219002795993101
+    second: PANTON-IKAME SDF Atlas_125
+  - first:
+      213: 1433989434584460488
+    second: PANTON-IKAME SDF Atlas_126
+  - first:
+      213: -4875847802558354420
+    second: PANTON-IKAME SDF Atlas_127
+  - first:
+      213: -2604205753372759354
+    second: PANTON-IKAME SDF Atlas_128
+  - first:
+      213: -7650144364233302226
+    second: PANTON-IKAME SDF Atlas_129
+  - first:
+      213: 704017561581557968
+    second: PANTON-IKAME SDF Atlas_130
+  - first:
+      213: -1720971474847550898
+    second: PANTON-IKAME SDF Atlas_131
+  - first:
+      213: 513787399507159245
+    second: PANTON-IKAME SDF Atlas_132
+  - first:
+      213: 1852221999681264465
+    second: PANTON-IKAME SDF Atlas_133
+  - first:
+      213: -3937063777438149411
+    second: PANTON-IKAME SDF Atlas_134
+  - first:
+      213: 2026193096575356154
+    second: PANTON-IKAME SDF Atlas_135
+  - first:
+      213: 2944801589455525414
+    second: PANTON-IKAME SDF Atlas_136
+  - first:
+      213: -5602217739332813840
+    second: PANTON-IKAME SDF Atlas_137
+  - first:
+      213: -7176179287435873823
+    second: PANTON-IKAME SDF Atlas_138
+  - first:
+      213: 6465925645969258965
+    second: PANTON-IKAME SDF Atlas_139
+  - first:
+      213: -1674367034813640128
+    second: PANTON-IKAME SDF Atlas_140
+  - first:
+      213: -2606121500077589966
+    second: PANTON-IKAME SDF Atlas_141
+  - first:
+      213: -6739648297617357548
+    second: PANTON-IKAME SDF Atlas_142
+  - first:
+      213: 4157188443043779863
+    second: PANTON-IKAME SDF Atlas_143
+  - first:
+      213: -3537539569446605780
+    second: PANTON-IKAME SDF Atlas_144
+  - first:
+      213: -1761632903108949213
+    second: PANTON-IKAME SDF Atlas_145
+  - first:
+      213: 7698581459111809386
+    second: PANTON-IKAME SDF Atlas_146
+  - first:
+      213: -2099676889968460997
+    second: PANTON-IKAME SDF Atlas_147
+  - first:
+      213: -8114064276304291150
+    second: PANTON-IKAME SDF Atlas_148
+  - first:
+      213: -4300342572074762183
+    second: PANTON-IKAME SDF Atlas_149
+  - first:
+      213: 2428053809821135757
+    second: PANTON-IKAME SDF Atlas_150
+  - first:
+      213: 609844393365080795
+    second: PANTON-IKAME SDF Atlas_151
+  - first:
+      213: -3046293433649300206
+    second: PANTON-IKAME SDF Atlas_152
+  - first:
+      213: -5405007321633370584
+    second: PANTON-IKAME SDF Atlas_153
+  - first:
+      213: 259581290381147555
+    second: PANTON-IKAME SDF Atlas_154
+  - first:
+      213: -2047550980074121440
+    second: PANTON-IKAME SDF Atlas_155
+  - first:
+      213: -4039970126132440243
+    second: PANTON-IKAME SDF Atlas_156
+  - first:
+      213: 6189900018358933531
+    second: PANTON-IKAME SDF Atlas_157
+  - first:
+      213: 2052637551287049137
+    second: PANTON-IKAME SDF Atlas_158
+  - first:
+      213: -1550240981110457529
+    second: PANTON-IKAME SDF Atlas_159
+  - first:
+      213: -6111909575015689983
+    second: PANTON-IKAME SDF Atlas_160
+  - first:
+      213: 1675174009174836393
+    second: PANTON-IKAME SDF Atlas_161
+  - first:
+      213: -5772646280556107788
+    second: PANTON-IKAME SDF Atlas_162
+  - first:
+      213: 4862378376319679906
+    second: PANTON-IKAME SDF Atlas_163
+  - first:
+      213: 5241495404686660102
+    second: PANTON-IKAME SDF Atlas_164
+  - first:
+      213: -1039465793838934737
+    second: PANTON-IKAME SDF Atlas_165
+  - first:
+      213: -3967055031563816735
+    second: PANTON-IKAME SDF Atlas_166
+  - first:
+      213: 8538897740043952906
+    second: PANTON-IKAME SDF Atlas_167
+  - first:
+      213: -4631784473702589328
+    second: PANTON-IKAME SDF Atlas_168
+  - first:
+      213: -6114512640340658692
+    second: PANTON-IKAME SDF Atlas_169
+  - first:
+      213: 8802713900095078609
+    second: PANTON-IKAME SDF Atlas_170
+  - first:
+      213: 7475745882583324574
+    second: PANTON-IKAME SDF Atlas_171
+  - first:
+      213: -4374729576905093164
+    second: PANTON-IKAME SDF Atlas_172
+  - first:
+      213: -6410289210332687669
+    second: PANTON-IKAME SDF Atlas_173
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 901
+        width: 47
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577682f8c904e2c80800000000000000
+      internalID: -8345662018310084747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_1
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 900
+        width: 67
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc34063d3d014e80800000000000000
+      internalID: -8196255290287178555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_2
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 900
+        width: 67
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b915eaccfb834770800000000000000
+      internalID: 8593866431805069750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_3
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 898
+        width: 65
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96f5f17cc123d910800000000000000
+      internalID: 1860868233003136669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_4
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 990
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13332b1e83c3a2ee0800000000000000
+      internalID: -1285148528658468047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_5
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 895
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787150819ebc5e400800000000000000
+      internalID: 352912347809257351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_6
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 973
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73aba16ee84a8ddc0800000000000000
+      internalID: -3613957767312000457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_7
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 973
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaca7a1d2c5647de0800000000000000
+      internalID: -1336331302006707030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_8
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 961
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba5f32c7340e0890800000000000000
+      internalID: -7490044492741911875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_9
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 957
+        width: 78
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0c90c66c92c4970800000000000000
+      internalID: 8740406909012132032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_10
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 948
+        width: 91
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc42b033c5a7a19f0800000000000000
+      internalID: -496950272459070259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_11
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 908
+        width: 75
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4910499a85e296970800000000000000
+      internalID: 8748574709480948116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_12
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 976
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c356445182d47b5a0800000000000000
+      internalID: -6505646302162557636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_13
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 976
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a54b975d29b2510800000000000000
+      internalID: 1525474344362597022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_14
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 944
+        width: 63
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bc4aa3d443f5440800000000000000
+      internalID: 4926714023667616603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_15
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 925
+        width: 59
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd49cff98de1177b0800000000000000
+      internalID: -5228363776654535457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_16
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 885
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3328ea34929621d50800000000000000
+      internalID: 6706538421058175539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_17
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 873
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4553c9291bc896e60800000000000000
+      internalID: 7956044911023502676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_18
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 869
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71ffe336226b3c30800000000000000
+      internalID: 4340170582121247099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_19
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 860
+        width: 66
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d1b630fe1676c10800000000000000
+      internalID: 2046712234845609345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_20
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 889
+        width: 67
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe566d1d52a86f820800000000000000
+      internalID: 2951698500826850799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_21
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 888
+        width: 67
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c636479e0c9905720800000000000000
+      internalID: 2832933219445531500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_22
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 875
+        width: 39
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c627c0dccd004c10800000000000000
+      internalID: 2035642204898666182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_23
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 846
+        width: 65
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10550e402749f73c0800000000000000
+      internalID: -4359602696842357503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_24
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 915
+        width: 59
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07549be7beb5209d0800000000000000
+      internalID: -2809582150524254864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_25
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 873
+        width: 64
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c689d57cbdd8e340800000000000000
+      internalID: 4893404796638824132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 794
+        width: 47
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9a0c1f25717e500800000000000000
+      internalID: 425334334820493805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_27
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 794
+        width: 82
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3612ccf0719096c80800000000000000
+      internalID: -8329116041191087773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_28
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 792
+        width: 66
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ecc48126825b890800000000000000
+      internalID: -7442998407380283846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_29
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 792
+        width: 67
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f381149485758a0800000000000000
+      internalID: -6316482880715866244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_30
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 790
+        width: 63
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cc3d3bc377f9b40800000000000000
+      internalID: 5449205176740334666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_31
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 785
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171671acc65a9f070800000000000000
+      internalID: 8140719688114463089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_32
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 781
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799c2ecf5bd447510800000000000000
+      internalID: 1545946016122063255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_33
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 772
+        width: 66
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499842eda2b72e560800000000000000
+      internalID: 7341565766613109140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_34
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 733
+        width: 42
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f778e07156202f3f0800000000000000
+      internalID: -868629144927303809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_35
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 733
+        width: 41
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58844198bedba4490800000000000000
+      internalID: -7761182188504856443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_36
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 821
+        width: 83
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1323f791bedef9800800000000000000
+      internalID: 621476867601281585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_37
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 802
+        width: 75
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4b847f0646c82d0800000000000000
+      internalID: -3275132461376817938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_38
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 801
+        width: 67
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f16f35db16886600800000000000000
+      internalID: 461766415905415671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_39
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 788
+        width: 65
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf06a10bb69977260800000000000000
+      internalID: 7095308425740574971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_40
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 777
+        width: 58
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398d946b9da929590800000000000000
+      internalID: -7668896955601659757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_41
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 797
+        width: 65
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1184dc2bdc6f2b50800000000000000
+      internalID: 6570590069962604828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 687
+        width: 65
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9feec7c479f2a630800000000000000
+      internalID: 3936983304238985117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_43
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 686
+        width: 76
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45cde103913608aa0800000000000000
+      internalID: -6160815330410177452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_44
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 761
+        width: 72
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab6e79156e8d0f60800000000000000
+      internalID: 8002208677777796012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_45
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 657
+        width: 70
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d437f6699062a450800000000000000
+      internalID: 6098543057386812626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_46
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 756
+        width: 58
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0f42db189495d50800000000000000
+      internalID: 6726488340027470064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_47
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 748
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5ade7510b6de6f0800000000000000
+      internalID: -653748717384522254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_48
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 748
+        width: 42
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73390beb87d39580800000000000000
+      internalID: -8821470249144994945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_49
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 712
+        width: 91
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd4733466adc5bb0800000000000000
+      internalID: -4945838158010429998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_50
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 684
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac8bc513c9fbbcc0800000000000000
+      internalID: -3694084453047759711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_51
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 715
+        width: 83
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4fc58da9b8f37190800000000000000
+      internalID: -7965749839524409523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_52
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 714
+        width: 73
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61ead722a3dfc950800000000000000
+      internalID: 6471623882961510762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_53
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 701
+        width: 67
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66eef4f7b17021dd0800000000000000
+      internalID: -2516941427065229722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_54
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 700
+        width: 65
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db524fe77eb6f0f0800000000000000
+      internalID: -1083469238011536424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_55
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 691
+        width: 58
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16644d7573b0d9e0800000000000000
+      internalID: -1598580550522345953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_56
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 728
+        width: 67
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650144e338785bce0800000000000000
+      internalID: -1390055912218816426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_57
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 579
+        width: 63
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff8f3444374ffa10800000000000000
+      internalID: 1945351853856231417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_58
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 579
+        width: 65
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8e36ff50a7a1230800000000000000
+      internalID: 3610332217469036747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_59
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 653
+        width: 63
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c647899f712c94620800000000000000
+      internalID: 2758949654968693868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_60
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 653
+        width: 40
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5536e1c3684fa87d0800000000000000
+      internalID: -2915248951397555371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_61
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 624
+        width: 73
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b4f03a246c29a70800000000000000
+      internalID: 8832339808732793691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_62
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 596
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59448601938f99190800000000000000
+      internalID: -7955054342801177451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_63
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 645
+        width: 63
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13adde74a7c572650800000000000000
+      internalID: 6208032291616053809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_64
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 627
+        width: 38
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a144bf50585ec70800000000000000
+      internalID: 8999745691106679452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_65
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 627
+        width: 81
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06275559e36ec1ff0800000000000000
+      internalID: -63923138222263712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_66
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 614
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfccad64123a66b0800000000000000
+      internalID: -5302370547954561088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_67
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 614
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc0a8300b7dce130800000000000000
+      internalID: 3597487353335778484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_68
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 613
+        width: 65
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1620aa4c05f4c2ae0800000000000000
+      internalID: -1572794961543691679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_69
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 605
+        width: 60
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10dea3b40d3ae3df0800000000000000
+      internalID: -198541218547045119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_70
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 660
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b9f69ab7af8cb80800000000000000
+      internalID: -8374168098064852205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_71
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 584
+        width: 68
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a9958b99d05f5d0800000000000000
+      internalID: -3029500220462753171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 471
+        width: 65
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ef7f14a31c2ca20800000000000000
+      internalID: 3081237551033876036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_73
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 471
+        width: 63
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac9b6404c266c870800000000000000
+      internalID: 8702751923967335588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_74
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 552
+        width: 82
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a603138fd3e1d81f0800000000000000
+      internalID: -1041142687346904982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_75
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 550
+        width: 65
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024085c3e008a4df0800000000000000
+      internalID: -195202835206896608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_76
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 530
+        width: 68
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ebd27982f972fd0800000000000000
+      internalID: -2366748082476040563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_77
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 509
+        width: 71
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e18ffa164cb9e80800000000000000
+      internalID: -8170721175090487668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_78
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 469
+        width: 66
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb988cb2b5f79040800000000000000
+      internalID: 4654458887926750154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_79
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 557
+        width: 65
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3448885b1076eee90800000000000000
+      internalID: -6994539914221550525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_80
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 539
+        width: 63
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aaf00a98e39403c0800000000000000
+      internalID: -4394224709181310295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_81
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 539
+        width: 38
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2ebf6e46580a0e0800000000000000
+      internalID: -2260660344521497942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_82
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 527
+        width: 80
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983401c73b7f48f90800000000000000
+      internalID: -6952159574500555895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_83
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 527
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7382c7f4cdcaef3b0800000000000000
+      internalID: -5476750034609625033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_84
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 526
+        width: 67
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ee8f8cd29b18f10800000000000000
+      internalID: 2270299293467864632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_85
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 519
+        width: 71
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec427e4226eddb30800000000000000
+      internalID: 4313857053110193376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_86
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 518
+        width: 59
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38ca18edc4c59ab0800000000000000
+      internalID: -5001875422483658690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_87
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 516
+        width: 70
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe3f06fe3bfdd750800000000000000
+      internalID: 6331492898987523827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_88
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 363
+        width: 82
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960c4064b8dca9480800000000000000
+      internalID: -8891568516230758295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_89
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 446
+        width: 63
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab4c975e10c3ebb0800000000000000
+      internalID: -4907867932352296032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_90
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 445
+        width: 76
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00e6b511d8d4dbb0800000000000000
+      internalID: -4912062901030297587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_91
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 428
+        width: 73
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f2875fd8d9450d0800000000000000
+      internalID: -3434947382742601891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_92
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 414
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71cfc96c65ef0a760800000000000000
+      internalID: 7467247830833101847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_93
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 381
+        width: 71
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c895213feed28ea60800000000000000
+      internalID: 7703457666920765836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_94
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 363
+        width: 65
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802addd4222a15c40800000000000000
+      internalID: 5499354888215044616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_95
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 451
+        width: 65
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f838a4b596c3820f0800000000000000
+      internalID: -1141596082337578097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_96
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 363
+        width: 65
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad0e49ee2bcec590800000000000000
+      internalID: -7651955314512753241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_97
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 451
+        width: 63
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6e14ffb27ec0470800000000000000
+      internalID: 8362312784272287467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_98
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 440
+        width: 108
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c67afd7d1872480800000000000000
+      internalID: -8924021372441105269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_99
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 439
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9367001643078a3d0800000000000000
+      internalID: -3195180565351336391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_100
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 433
+        width: 80
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1200051c1bb0a2d0800000000000000
+      internalID: -3269407600185179622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_101
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 432
+        width: 70
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492164154217121d0800000000000000
+      internalID: -3377293844754853228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_102
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 447
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025d5434982b78450800000000000000
+      internalID: 6091033323650798880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_103
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 339
+        width: 62
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04fb8313295c5380800000000000000
+      internalID: -8981205549696945138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_104
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 339
+        width: 60
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaeacf2ba077277e0800000000000000
+      internalID: -1769220815766901078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_105
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 323
+        width: 70
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c94ad517e1560e10800000000000000
+      internalID: 2163506723944024520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_106
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 319
+        width: 68
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3679aab82a217f10800000000000000
+      internalID: 2265638441962796602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_107
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 306
+        width: 45
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367129c8d68d75000800000000000000
+      internalID: 24726287995246435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_108
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 293
+        width: 82
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d31901ae9220b40800000000000000
+      internalID: 5404928588075056422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_109
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 352
+        width: 61
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89174ea84faab6040800000000000000
+      internalID: 4641991808214397336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_110
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 352
+        width: 98
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910809132263f45d0800000000000000
+      internalID: -3076180499982417895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_111
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 346
+        width: 58
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3c98fefe7204010800000000000000
+      internalID: 1170979814585779185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_112
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 346
+        width: 73
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db211a34113d51860800000000000000
+      internalID: 7500132825557963453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_113
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 345
+        width: 68
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37dd30f54c03a8d0800000000000000
+      internalID: -2836409845790419139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_114
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 378
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11899ae1bbfd52b60800000000000000
+      internalID: 7720823130962892817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_115
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 310
+        width: 71
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a955a032b16766080800000000000000
+      internalID: -9194531730306214502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_116
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 250
+        width: 80
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1f416725d7348e0800000000000000
+      internalID: -1710385640348782091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_117
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 231
+        width: 80
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4d1ea1b123cead0800000000000000
+      internalID: -2671705386941033263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_118
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 217
+        width: 60
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33689519422431450800000000000000
+      internalID: 6058258648568268339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_119
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 214
+        width: 70
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1eec797ce01721a0800000000000000
+      internalID: -6834475301674881508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_120
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 211
+        width: 68
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82afa5b566f9bf10800000000000000
+      internalID: 2286129202567553675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_121
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 200
+        width: 45
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709f63c38361e0480800000000000000
+      internalID: -8931176580244899577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_122
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 187
+        width: 76
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4ff4805da58f8c0800000000000000
+      internalID: -3965319600885730138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_123
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 275
+        width: 71
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e651d9a9f403fd20800000000000000
+      internalID: 3310995621389883107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_124
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 264
+        width: 65
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c301fb8bb275f230800000000000000
+      internalID: 3671967221022786504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_125
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 264
+        width: 60
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0821df39a4b67e00800000000000000
+      internalID: 1042219002795993101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_126
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 259
+        width: 65
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cce11c0bcd86e310800000000000000
+      internalID: 1433989434584460488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_127
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 259
+        width: 63
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ce3a5c142855cb0800000000000000
+      internalID: -4875847802558354420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_128
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 259
+        width: 58
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca203c3aa00cdbd0800000000000000
+      internalID: -2604205753372759354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_129
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 259
+        width: 73
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2fda61ab3a35d590800000000000000
+      internalID: -7650144364233302226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_130
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 258
+        width: 38
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d894b10e3c25c900800000000000000
+      internalID: 704017561581557968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_131
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 224
+        width: 53
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42b12dcf81ed18e0800000000000000
+      internalID: -1720971474847550898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_132
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 129
+        width: 45
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc822bdeae6512700800000000000000
+      internalID: 513787399507159245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_133
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 121
+        width: 67
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b5a20681a64b910800000000000000
+      internalID: 1852221999681264465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_134
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 109
+        width: 67
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4ddb79a5dbc59c0800000000000000
+      internalID: -3937063777438149411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_135
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 108
+        width: 54
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc09b7d2eb7e1c10800000000000000
+      internalID: 2026193096575356154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_136
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 106
+        width: 69
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626908181790ed820800000000000000
+      internalID: 2944801589455525414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_137
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 105
+        width: 67
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbfcacd5ace042b0800000000000000
+      internalID: -5602217739332813840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_138
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 95
+        width: 92
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e17ed785f6196c90800000000000000
+      internalID: -7176179287435873823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_139
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 88
+        width: 75
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9f518fd159bb950800000000000000
+      internalID: 6465925645969258965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_140
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 176
+        width: 69
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0421f429d0473c8e0800000000000000
+      internalID: -1674367034813640128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_141
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 88
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23afd52bd4235dbd0800000000000000
+      internalID: -2606121500077589966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_142
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 176
+        width: 63
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415837dd495f772a0800000000000000
+      internalID: -6739648297617357548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_143
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 88
+        width: 63
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715dbfbfcdc41b930800000000000000
+      internalID: 4157188443043779863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_144
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 176
+        width: 54
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c2f38118228eec0800000000000000
+      internalID: -3537539569446605780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_145
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 172
+        width: 65
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b0d89453c6d87e0800000000000000
+      internalID: -1761632903108949213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_146
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 172
+        width: 63
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6194c85c0bd6da60800000000000000
+      internalID: 7698581459111809386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_147
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 172
+        width: 58
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b355e3ef27cd2e0800000000000000
+      internalID: -2099676889968460997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_148
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 172
+        width: 57
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba1236e78d056f80800000000000000
+      internalID: -8114064276304291150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_149
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 172
+        width: 72
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9308ef2073d1254c0800000000000000
+      internalID: -4300342572074762183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_150
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 155
+        width: 57
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d833ced531e22b120800000000000000
+      internalID: 2428053809821135757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_151
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda0ac2ae3a967800800000000000000
+      internalID: 609844393365080795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_152
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 46
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d7ab5134469b5d0800000000000000
+      internalID: -3046293433649300206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_153
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 0
+        width: 67
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e48a95a7e8df4b0800000000000000
+      internalID: -5405007321633370584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_154
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 0
+        width: 67
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad718beec73a9300800000000000000
+      internalID: 259581290381147555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_155
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 38
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027dd256b33a593e0800000000000000
+      internalID: -2047550980074121440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_156
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 0
+        width: 67
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d439fa033942fe7c0800000000000000
+      internalID: -4039970126132440243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_157
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 0
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18d77d6541f6e550800000000000000
+      internalID: 6189900018358933531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_158
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 0
+        width: 70
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb97114afe6c7c10800000000000000
+      internalID: 2052637551287049137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_159
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 0
+        width: 89
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b78ac8a007c7ae0800000000000000
+      internalID: -1550240981110457529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_160
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 0
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10191e1bf922e2ba0800000000000000
+      internalID: -6111909575015689983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_161
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 0
+        width: 63
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a445d9c2e96f3710800000000000000
+      internalID: 1675174009174836393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_162
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 88
+        width: 43
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f72979eac073efa0800000000000000
+      internalID: -5772646280556107788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_163
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 0
+        width: 65
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad331c0f53aa7340800000000000000
+      internalID: 4862378376319679906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_164
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 87
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602d038cc488db840800000000000000
+      internalID: 5241495404686660102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_165
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 86
+        width: 69
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f259f0a2e531391f0800000000000000
+      internalID: -1039465793838934737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_166
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 87
+        width: 58
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e07637977032f8c0800000000000000
+      internalID: -3967055031563816735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_167
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 0
+        width: 63
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03a4b8e042408670800000000000000
+      internalID: 8538897740043952906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_168
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 85
+        width: 38
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c99c8bf8898bfb0800000000000000
+      internalID: -4631784473702589328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_169
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 85
+        width: 38
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5fbd15623e42ba0800000000000000
+      internalID: -6114512640340658692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_170
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 78
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d08f8247a5892a70800000000000000
+      internalID: 8802713900095078609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_171
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 0
+        width: 69
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97d772a54f2fb760800000000000000
+      internalID: 7475745882583324574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_172
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 0
+        width: 86
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df4d2cc0a6d943c0800000000000000
+      internalID: -4374729576905093164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PANTON-IKAME SDF Atlas_173
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 0
+        width: 54
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2d9962de31a07a0800000000000000
+      internalID: -6410289210332687669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PANTON-IKAME SDF Atlas_0: -8345662018310084747
+      PANTON-IKAME SDF Atlas_1: -8196255290287178555
+      PANTON-IKAME SDF Atlas_10: -496950272459070259
+      PANTON-IKAME SDF Atlas_100: -3269407600185179622
+      PANTON-IKAME SDF Atlas_101: -3377293844754853228
+      PANTON-IKAME SDF Atlas_102: 6091033323650798880
+      PANTON-IKAME SDF Atlas_103: -8981205549696945138
+      PANTON-IKAME SDF Atlas_104: -1769220815766901078
+      PANTON-IKAME SDF Atlas_105: 2163506723944024520
+      PANTON-IKAME SDF Atlas_106: 2265638441962796602
+      PANTON-IKAME SDF Atlas_107: 24726287995246435
+      PANTON-IKAME SDF Atlas_108: 5404928588075056422
+      PANTON-IKAME SDF Atlas_109: 4641991808214397336
+      PANTON-IKAME SDF Atlas_11: 8748574709480948116
+      PANTON-IKAME SDF Atlas_110: -3076180499982417895
+      PANTON-IKAME SDF Atlas_111: 1170979814585779185
+      PANTON-IKAME SDF Atlas_112: 7500132825557963453
+      PANTON-IKAME SDF Atlas_113: -2836409845790419139
+      PANTON-IKAME SDF Atlas_114: 7720823130962892817
+      PANTON-IKAME SDF Atlas_115: -9194531730306214502
+      PANTON-IKAME SDF Atlas_116: -1710385640348782091
+      PANTON-IKAME SDF Atlas_117: -2671705386941033263
+      PANTON-IKAME SDF Atlas_118: 6058258648568268339
+      PANTON-IKAME SDF Atlas_119: -6834475301674881508
+      PANTON-IKAME SDF Atlas_12: -6505646302162557636
+      PANTON-IKAME SDF Atlas_120: 2286129202567553675
+      PANTON-IKAME SDF Atlas_121: -8931176580244899577
+      PANTON-IKAME SDF Atlas_122: -3965319600885730138
+      PANTON-IKAME SDF Atlas_123: 3310995621389883107
+      PANTON-IKAME SDF Atlas_124: 3671967221022786504
+      PANTON-IKAME SDF Atlas_125: 1042219002795993101
+      PANTON-IKAME SDF Atlas_126: 1433989434584460488
+      PANTON-IKAME SDF Atlas_127: -4875847802558354420
+      PANTON-IKAME SDF Atlas_128: -2604205753372759354
+      PANTON-IKAME SDF Atlas_129: -7650144364233302226
+      PANTON-IKAME SDF Atlas_13: 1525474344362597022
+      PANTON-IKAME SDF Atlas_130: 704017561581557968
+      PANTON-IKAME SDF Atlas_131: -1720971474847550898
+      PANTON-IKAME SDF Atlas_132: 513787399507159245
+      PANTON-IKAME SDF Atlas_133: 1852221999681264465
+      PANTON-IKAME SDF Atlas_134: -3937063777438149411
+      PANTON-IKAME SDF Atlas_135: 2026193096575356154
+      PANTON-IKAME SDF Atlas_136: 2944801589455525414
+      PANTON-IKAME SDF Atlas_137: -5602217739332813840
+      PANTON-IKAME SDF Atlas_138: -7176179287435873823
+      PANTON-IKAME SDF Atlas_139: 6465925645969258965
+      PANTON-IKAME SDF Atlas_14: 4926714023667616603
+      PANTON-IKAME SDF Atlas_140: -1674367034813640128
+      PANTON-IKAME SDF Atlas_141: -2606121500077589966
+      PANTON-IKAME SDF Atlas_142: -6739648297617357548
+      PANTON-IKAME SDF Atlas_143: 4157188443043779863
+      PANTON-IKAME SDF Atlas_144: -3537539569446605780
+      PANTON-IKAME SDF Atlas_145: -1761632903108949213
+      PANTON-IKAME SDF Atlas_146: 7698581459111809386
+      PANTON-IKAME SDF Atlas_147: -2099676889968460997
+      PANTON-IKAME SDF Atlas_148: -8114064276304291150
+      PANTON-IKAME SDF Atlas_149: -4300342572074762183
+      PANTON-IKAME SDF Atlas_15: -5228363776654535457
+      PANTON-IKAME SDF Atlas_150: 2428053809821135757
+      PANTON-IKAME SDF Atlas_151: 609844393365080795
+      PANTON-IKAME SDF Atlas_152: -3046293433649300206
+      PANTON-IKAME SDF Atlas_153: -5405007321633370584
+      PANTON-IKAME SDF Atlas_154: 259581290381147555
+      PANTON-IKAME SDF Atlas_155: -2047550980074121440
+      PANTON-IKAME SDF Atlas_156: -4039970126132440243
+      PANTON-IKAME SDF Atlas_157: 6189900018358933531
+      PANTON-IKAME SDF Atlas_158: 2052637551287049137
+      PANTON-IKAME SDF Atlas_159: -1550240981110457529
+      PANTON-IKAME SDF Atlas_16: 6706538421058175539
+      PANTON-IKAME SDF Atlas_160: -6111909575015689983
+      PANTON-IKAME SDF Atlas_161: 1675174009174836393
+      PANTON-IKAME SDF Atlas_162: -5772646280556107788
+      PANTON-IKAME SDF Atlas_163: 4862378376319679906
+      PANTON-IKAME SDF Atlas_164: 5241495404686660102
+      PANTON-IKAME SDF Atlas_165: -1039465793838934737
+      PANTON-IKAME SDF Atlas_166: -3967055031563816735
+      PANTON-IKAME SDF Atlas_167: 8538897740043952906
+      PANTON-IKAME SDF Atlas_168: -4631784473702589328
+      PANTON-IKAME SDF Atlas_169: -6114512640340658692
+      PANTON-IKAME SDF Atlas_17: 7956044911023502676
+      PANTON-IKAME SDF Atlas_170: 8802713900095078609
+      PANTON-IKAME SDF Atlas_171: 7475745882583324574
+      PANTON-IKAME SDF Atlas_172: -4374729576905093164
+      PANTON-IKAME SDF Atlas_173: -6410289210332687669
+      PANTON-IKAME SDF Atlas_18: 4340170582121247099
+      PANTON-IKAME SDF Atlas_19: 2046712234845609345
+      PANTON-IKAME SDF Atlas_2: 8593866431805069750
+      PANTON-IKAME SDF Atlas_20: 2951698500826850799
+      PANTON-IKAME SDF Atlas_21: 2832933219445531500
+      PANTON-IKAME SDF Atlas_22: 2035642204898666182
+      PANTON-IKAME SDF Atlas_23: -4359602696842357503
+      PANTON-IKAME SDF Atlas_24: -2809582150524254864
+      PANTON-IKAME SDF Atlas_25: 4893404796638824132
+      PANTON-IKAME SDF Atlas_26: 425334334820493805
+      PANTON-IKAME SDF Atlas_27: -8329116041191087773
+      PANTON-IKAME SDF Atlas_28: -7442998407380283846
+      PANTON-IKAME SDF Atlas_29: -6316482880715866244
+      PANTON-IKAME SDF Atlas_3: 1860868233003136669
+      PANTON-IKAME SDF Atlas_30: 5449205176740334666
+      PANTON-IKAME SDF Atlas_31: 8140719688114463089
+      PANTON-IKAME SDF Atlas_32: 1545946016122063255
+      PANTON-IKAME SDF Atlas_33: 7341565766613109140
+      PANTON-IKAME SDF Atlas_34: -868629144927303809
+      PANTON-IKAME SDF Atlas_35: -7761182188504856443
+      PANTON-IKAME SDF Atlas_36: 621476867601281585
+      PANTON-IKAME SDF Atlas_37: -3275132461376817938
+      PANTON-IKAME SDF Atlas_38: 461766415905415671
+      PANTON-IKAME SDF Atlas_39: 7095308425740574971
+      PANTON-IKAME SDF Atlas_4: -1285148528658468047
+      PANTON-IKAME SDF Atlas_40: -7668896955601659757
+      PANTON-IKAME SDF Atlas_41: 6570590069962604828
+      PANTON-IKAME SDF Atlas_42: 3936983304238985117
+      PANTON-IKAME SDF Atlas_43: -6160815330410177452
+      PANTON-IKAME SDF Atlas_44: 8002208677777796012
+      PANTON-IKAME SDF Atlas_45: 6098543057386812626
+      PANTON-IKAME SDF Atlas_46: 6726488340027470064
+      PANTON-IKAME SDF Atlas_47: -653748717384522254
+      PANTON-IKAME SDF Atlas_48: -8821470249144994945
+      PANTON-IKAME SDF Atlas_49: -4945838158010429998
+      PANTON-IKAME SDF Atlas_5: 352912347809257351
+      PANTON-IKAME SDF Atlas_50: -3694084453047759711
+      PANTON-IKAME SDF Atlas_51: -7965749839524409523
+      PANTON-IKAME SDF Atlas_52: 6471623882961510762
+      PANTON-IKAME SDF Atlas_53: -2516941427065229722
+      PANTON-IKAME SDF Atlas_54: -1083469238011536424
+      PANTON-IKAME SDF Atlas_55: -1598580550522345953
+      PANTON-IKAME SDF Atlas_56: -1390055912218816426
+      PANTON-IKAME SDF Atlas_57: 1945351853856231417
+      PANTON-IKAME SDF Atlas_58: 3610332217469036747
+      PANTON-IKAME SDF Atlas_59: 2758949654968693868
+      PANTON-IKAME SDF Atlas_6: -3613957767312000457
+      PANTON-IKAME SDF Atlas_60: -2915248951397555371
+      PANTON-IKAME SDF Atlas_61: 8832339808732793691
+      PANTON-IKAME SDF Atlas_62: -7955054342801177451
+      PANTON-IKAME SDF Atlas_63: 6208032291616053809
+      PANTON-IKAME SDF Atlas_64: 8999745691106679452
+      PANTON-IKAME SDF Atlas_65: -63923138222263712
+      PANTON-IKAME SDF Atlas_66: -5302370547954561088
+      PANTON-IKAME SDF Atlas_67: 3597487353335778484
+      PANTON-IKAME SDF Atlas_68: -1572794961543691679
+      PANTON-IKAME SDF Atlas_69: -198541218547045119
+      PANTON-IKAME SDF Atlas_7: -1336331302006707030
+      PANTON-IKAME SDF Atlas_70: -8374168098064852205
+      PANTON-IKAME SDF Atlas_71: -3029500220462753171
+      PANTON-IKAME SDF Atlas_72: 3081237551033876036
+      PANTON-IKAME SDF Atlas_73: 8702751923967335588
+      PANTON-IKAME SDF Atlas_74: -1041142687346904982
+      PANTON-IKAME SDF Atlas_75: -195202835206896608
+      PANTON-IKAME SDF Atlas_76: -2366748082476040563
+      PANTON-IKAME SDF Atlas_77: -8170721175090487668
+      PANTON-IKAME SDF Atlas_78: 4654458887926750154
+      PANTON-IKAME SDF Atlas_79: -6994539914221550525
+      PANTON-IKAME SDF Atlas_8: -7490044492741911875
+      PANTON-IKAME SDF Atlas_80: -4394224709181310295
+      PANTON-IKAME SDF Atlas_81: -2260660344521497942
+      PANTON-IKAME SDF Atlas_82: -6952159574500555895
+      PANTON-IKAME SDF Atlas_83: -5476750034609625033
+      PANTON-IKAME SDF Atlas_84: 2270299293467864632
+      PANTON-IKAME SDF Atlas_85: 4313857053110193376
+      PANTON-IKAME SDF Atlas_86: -5001875422483658690
+      PANTON-IKAME SDF Atlas_87: 6331492898987523827
+      PANTON-IKAME SDF Atlas_88: -8891568516230758295
+      PANTON-IKAME SDF Atlas_89: -4907867932352296032
+      PANTON-IKAME SDF Atlas_9: 8740406909012132032
+      PANTON-IKAME SDF Atlas_90: -4912062901030297587
+      PANTON-IKAME SDF Atlas_91: -3434947382742601891
+      PANTON-IKAME SDF Atlas_92: 7467247830833101847
+      PANTON-IKAME SDF Atlas_93: 7703457666920765836
+      PANTON-IKAME SDF Atlas_94: 5499354888215044616
+      PANTON-IKAME SDF Atlas_95: -1141596082337578097
+      PANTON-IKAME SDF Atlas_96: -7651955314512753241
+      PANTON-IKAME SDF Atlas_97: 8362312784272287467
+      PANTON-IKAME SDF Atlas_98: -8924021372441105269
+      PANTON-IKAME SDF Atlas_99: -3195180565351336391
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

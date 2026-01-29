@@ -1,0 +1,20 @@
+{
+  "name": "falcon.modules.ui.profile",
+  "displayName": "UI Profile",
+  "version": "1.1.46",
+  "unity": "6000.0",
+  "description": "Giao diện thông tin người chơi và có thể tùy chỉnh",
+  "author": {
+    "name": "dongvv",
+    "email": "dongvv@falcongames.com"
+  },
+  "dependencies": {
+    "falcon.helpers.ui": "1.0.20",
+    "falcon.helpers.eventbus": "1.0.9",
+    "falcon.helpers.gamedatautils": "1.0.2",
+    "falcon.modules.core.accountdata": "1.1.8",
+    "falcon.modules.core.network": "1.2.6",
+    "falcon.modules.core.ui": "1.2.2",
+    "falcon.helpers.configimporter.editor": "1.0.10"
+  }
+}

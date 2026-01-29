@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8ee37f4350256f4681968551125d231, type: 3}
+  m_Name: ShopSO
+  m_EditorClassIdentifier: 
+  defaultCoinSprite: {fileID: 21300000, guid: 3d5cefa061ddd484887c3785e7cd109f, type: 3}
+  coinMappingList:
+  - packId: gold_1_99
+    icon: {fileID: 21300000, guid: 3d5cefa061ddd484887c3785e7cd109f, type: 3}
+    bestValue: 0
+  - packId: gold_4_99
+    icon: {fileID: 21300000, guid: 3d5cefa061ddd484887c3785e7cd109f, type: 3}
+    bestValue: 0
+  - packId: gold_9_99
+    icon: {fileID: 21300000, guid: 3d5cefa061ddd484887c3785e7cd109f, type: 3}
+    bestValue: 0
+  - packId: gold_24_99
+    icon: {fileID: 21300000, guid: 3d5cefa061ddd484887c3785e7cd109f, type: 3}
+    bestValue: 0
+  - packId: gold_49_99
+    icon: {fileID: 21300000, guid: 3d5cefa061ddd484887c3785e7cd109f, type: 3}
+    bestValue: 0
+  - packId: gold_99_99
+    icon: {fileID: 21300000, guid: 3d5cefa061ddd484887c3785e7cd109f, type: 3}
+    bestValue: 0
+  - packId: remove_ads_bundle
+    icon: {fileID: 21300000, guid: 3d5cefa061ddd484887c3785e7cd109f, type: 3}
+    bestValue: 0
+  - packId: starter_pack
+    icon: {fileID: 21300000, guid: 3d5cefa061ddd484887c3785e7cd109f, type: 3}
+    bestValue: 0
+  - packId: s_bundle
+    icon: {fileID: 21300000, guid: 3d5cefa061ddd484887c3785e7cd109f, type: 3}
+    bestValue: 0
+  - packId: m_bundle
+    icon: {fileID: -2820548338656250832, guid: a1621e2a135b780438fbb2e811d77d36, type: 3}
+    bestValue: 0
+  - packId: l_bundle
+    icon: {fileID: 6036382710247498611, guid: d83d34d030d447142ba287feec115fee, type: 3}
+    bestValue: 0
+  - packId: xl_bundle
+    icon: {fileID: 21300000, guid: 9cce69f335f466f4d836ee7932e3ba2b, type: 3}
+    bestValue: 0

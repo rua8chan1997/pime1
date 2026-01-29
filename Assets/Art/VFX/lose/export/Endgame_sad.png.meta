@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 0b178e517ecd4834b96484f21e5a6f9e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 558074345543920240
+    second: Endgame_sad_0
+  - first:
+      213: 6538180410256034387
+    second: Endgame_sad_1
+  - first:
+      213: -8770079754139303257
+    second: Endgame_sad_2
+  - first:
+      213: -4132922890760086081
+    second: Endgame_sad_3
+  - first:
+      213: -8159785235585382584
+    second: Endgame_sad_4
+  - first:
+      213: 6075916953552325190
+    second: Endgame_sad_5
+  - first:
+      213: -7510172694871931832
+    second: Endgame_sad_6
+  - first:
+      213: -3624068607205999861
+    second: Endgame_sad_7
+  - first:
+      213: 7977062420052272584
+    second: Endgame_sad_8
+  - first:
+      213: -2709655762801111593
+    second: Endgame_sad_9
+  - first:
+      213: -8484065953093756785
+    second: Endgame_sad_10
+  - first:
+      213: -7291746060465068311
+    second: Endgame_sad_11
+  - first:
+      213: -4899024202128870824
+    second: Endgame_sad_12
+  - first:
+      213: 3065673494239871553
+    second: Endgame_sad_13
+  - first:
+      213: -7693634491887901295
+    second: Endgame_sad_14
+  - first:
+      213: 2009909743328670291
+    second: Endgame_sad_15
+  - first:
+      213: 2111081097656237733
+    second: Endgame_sad_16
+  - first:
+      213: 3883006237108900908
+    second: Endgame_sad_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Endgame_sad_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 328
+        width: 95
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a676419adaeb700800000000000000
+      internalID: 558074345543920240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_1
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 328
+        width: 92
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a8abe31784cba50800000000000000
+      internalID: 6538180410256034387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 387
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a28ea2fdea6a4680800000000000000
+      internalID: -8770079754139303257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_3
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 148
+        width: 186
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd1a2c2788e4a6c0800000000000000
+      internalID: -4132922890760086081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_4
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 313
+        width: 54
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847c4758f8e92ce80800000000000000
+      internalID: -8159785235585382584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_5
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 312
+        width: 42
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a8245174ef15450800000000000000
+      internalID: 6075916953552325190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_6
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 314
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844025089b186c790800000000000000
+      internalID: -7510172694871931832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_7
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 261
+        width: 56
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b77d98dc8b4bdc0800000000000000
+      internalID: -3624068607205999861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_8
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 314
+        width: 37
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5655ab10834be60800000000000000
+      internalID: 7977062420052272584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_9
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 302
+        width: 98
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd46aaa07e556ad0800000000000000
+      internalID: -2709655762801111593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_10
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 181
+        width: 137
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f885cd657fa824a80800000000000000
+      internalID: -8484065953093756785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_11
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 182
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e620a167938eca90800000000000000
+      internalID: -7291746060465068311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 4
+        width: 243
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852311eb17b230cb0800000000000000
+      internalID: -4899024202128870824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_13
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 148
+        width: 48
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1428f75ecc57b8a20800000000000000
+      internalID: 3065673494239871553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_14
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 5
+        width: 130
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19524573138ba3590800000000000000
+      internalID: -7693634491887901295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_15
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 84
+        width: 10
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352b3b93342a4eb10800000000000000
+      internalID: 2009909743328670291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_16
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 4
+        width: 10
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae77d5c2111c4d10800000000000000
+      internalID: 2111081097656237733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Endgame_sad_17
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 4
+        width: 10
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24908f799533e530800000000000000
+      internalID: 3883006237108900908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Endgame_sad_0: 558074345543920240
+      Endgame_sad_1: 6538180410256034387
+      Endgame_sad_10: -8484065953093756785
+      Endgame_sad_11: -7291746060465068311
+      Endgame_sad_12: -4899024202128870824
+      Endgame_sad_13: 3065673494239871553
+      Endgame_sad_14: -7693634491887901295
+      Endgame_sad_15: 2009909743328670291
+      Endgame_sad_16: 2111081097656237733
+      Endgame_sad_17: 3883006237108900908
+      Endgame_sad_2: -8770079754139303257
+      Endgame_sad_3: -4132922890760086081
+      Endgame_sad_4: -8159785235585382584
+      Endgame_sad_5: 6075916953552325190
+      Endgame_sad_6: -7510172694871931832
+      Endgame_sad_7: -3624068607205999861
+      Endgame_sad_8: 7977062420052272584
+      Endgame_sad_9: -2709655762801111593
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

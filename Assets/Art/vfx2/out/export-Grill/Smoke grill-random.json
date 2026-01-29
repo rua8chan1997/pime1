@@ -1,0 +1,118 @@
+{
+"skeleton": { "hash": "C4mPwmJJ38Y", "spine": "4.2.43", "images": "C:/Users/spine/Desktop/LucNN/foodie jam/VFX/export-Grill/New Folder (2)", "audio": "./audio" },
+"bones": [
+	{ "name": "root", "x": 26.49, "y": 121.21 },
+	{
+		"name": "cannon_muzzle_after_smoke_sheet",
+		"parent": "root",
+		"length": 35.39,
+		"rotation": 88.02,
+		"x": -1.26,
+		"y": 6.41,
+		"scaleX": 1.3037,
+		"scaleY": 0.7248
+	}
+],
+"slots": [
+	{ "name": "cannon_muzzle_after_smoke_sheet", "bone": "cannon_muzzle_after_smoke_sheet" },
+	{ "name": "cannon_muzzle_after_smoke_sheet2", "bone": "cannon_muzzle_after_smoke_sheet" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"cannon_muzzle_after_smoke_sheet": {
+				"cannon_muzzle_after_smoke_sheet_1": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_2": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_3": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_4": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_5": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_6": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_7": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_8": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_9": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_10": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_11": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_12": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_13": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_14": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_15": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_16": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 }
+			},
+			"cannon_muzzle_after_smoke_sheet2": {
+				"cannon_muzzle_after_smoke_sheet_1": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_2": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_3": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_4": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_5": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_6": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_7": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_8": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_9": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_10": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_11": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_12": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_13": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_14": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_15": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 },
+				"cannon_muzzle_after_smoke_sheet_16": { "x": 41.71, "y": -0.97, "rotation": -88.02, "width": 128, "height": 128 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"cannon_muzzle_after_smoke_sheet": {
+				"attachment": [
+					{ "name": "cannon_muzzle_after_smoke_sheet_1" },
+					{ "time": 0.1, "name": "cannon_muzzle_after_smoke_sheet_2" },
+					{ "time": 0.2, "name": "cannon_muzzle_after_smoke_sheet_3" },
+					{ "time": 0.2667, "name": "cannon_muzzle_after_smoke_sheet_4" },
+					{ "time": 0.3667, "name": "cannon_muzzle_after_smoke_sheet_5" },
+					{ "time": 0.5, "name": "cannon_muzzle_after_smoke_sheet_6" },
+					{ "time": 0.6, "name": "cannon_muzzle_after_smoke_sheet_7" },
+					{ "time": 0.7, "name": "cannon_muzzle_after_smoke_sheet_8" },
+					{ "time": 0.7667, "name": "cannon_muzzle_after_smoke_sheet_9" },
+					{ "time": 0.8667, "name": "cannon_muzzle_after_smoke_sheet_10" },
+					{ "time": 0.9667, "name": "cannon_muzzle_after_smoke_sheet_11" },
+					{ "time": 1.0667, "name": "cannon_muzzle_after_smoke_sheet_12" },
+					{ "time": 1.1667, "name": "cannon_muzzle_after_smoke_sheet_13" },
+					{ "time": 1.2333, "name": "cannon_muzzle_after_smoke_sheet_14" },
+					{ "time": 1.3667, "name": "cannon_muzzle_after_smoke_sheet_15" },
+					{ "time": 1.4667, "name": "cannon_muzzle_after_smoke_sheet_16" },
+					{ "time": 1.5667 }
+				]
+			},
+			"cannon_muzzle_after_smoke_sheet2": {
+				"attachment": [
+					{ "name": "cannon_muzzle_after_smoke_sheet_1" },
+					{ "time": 0.1, "name": "cannon_muzzle_after_smoke_sheet_2" },
+					{ "time": 0.2, "name": "cannon_muzzle_after_smoke_sheet_3" },
+					{ "time": 0.2667, "name": "cannon_muzzle_after_smoke_sheet_4" },
+					{ "time": 0.3667, "name": "cannon_muzzle_after_smoke_sheet_5" },
+					{ "time": 0.5, "name": "cannon_muzzle_after_smoke_sheet_6" },
+					{ "time": 0.6, "name": "cannon_muzzle_after_smoke_sheet_7" },
+					{ "time": 0.7, "name": "cannon_muzzle_after_smoke_sheet_8" },
+					{ "time": 0.7667, "name": "cannon_muzzle_after_smoke_sheet_9" },
+					{ "time": 0.8667, "name": "cannon_muzzle_after_smoke_sheet_10" },
+					{ "time": 0.9667, "name": "cannon_muzzle_after_smoke_sheet_11" },
+					{ "time": 1.0667, "name": "cannon_muzzle_after_smoke_sheet_12" },
+					{ "time": 1.1667, "name": "cannon_muzzle_after_smoke_sheet_13" },
+					{ "time": 1.2333, "name": "cannon_muzzle_after_smoke_sheet_14" },
+					{ "time": 1.3667, "name": "cannon_muzzle_after_smoke_sheet_15" },
+					{ "time": 1.4667, "name": "cannon_muzzle_after_smoke_sheet_16" },
+					{ "time": 1.5667 }
+				]
+			}
+		},
+		"bones": {
+			"cannon_muzzle_after_smoke_sheet": {
+				"translate": [
+					{ "x": 0.69, "y": 20.07 }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,6 @@
+red.png
+size:716,192
+filter:Linear,Linear
+pma:true
+Red ribbon (1)
+bounds:2,2,712,188

@@ -1,0 +1,1885 @@
+fileFormatVersion: 2
+guid: c863d1bf14721f549887eca473f582ae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3167250002931045255
+    second: Anim_Shipper_0
+  - first:
+      213: -7551935741015276242
+    second: Anim_Shipper_1
+  - first:
+      213: 8493898896451077936
+    second: Anim_Shipper_2
+  - first:
+      213: -7801914811697194856
+    second: Anim_Shipper_3
+  - first:
+      213: -1943486110349380585
+    second: Anim_Shipper_4
+  - first:
+      213: 3856554720436323825
+    second: Anim_Shipper_5
+  - first:
+      213: 674099991554469044
+    second: Anim_Shipper_6
+  - first:
+      213: 5937637712021876740
+    second: Anim_Shipper_7
+  - first:
+      213: 4847752581820630228
+    second: Anim_Shipper_8
+  - first:
+      213: 2740203437022663893
+    second: Anim_Shipper_9
+  - first:
+      213: -3791128247506489637
+    second: Anim_Shipper_10
+  - first:
+      213: 6738597937209297201
+    second: Anim_Shipper_11
+  - first:
+      213: -3940877848270048376
+    second: Anim_Shipper_12
+  - first:
+      213: 6289002720519465967
+    second: Anim_Shipper_13
+  - first:
+      213: -699280609250092030
+    second: Anim_Shipper_14
+  - first:
+      213: -7031983054750394082
+    second: Anim_Shipper_15
+  - first:
+      213: -2229305257816266179
+    second: Anim_Shipper_16
+  - first:
+      213: -1817309492679565184
+    second: Anim_Shipper_17
+  - first:
+      213: -5814334118162665107
+    second: Anim_Shipper_18
+  - first:
+      213: 5262838857447979245
+    second: Anim_Shipper_19
+  - first:
+      213: -4148405782532854954
+    second: Anim_Shipper_20
+  - first:
+      213: 6741902028570480354
+    second: Anim_Shipper_21
+  - first:
+      213: 610794474981739166
+    second: Anim_Shipper_22
+  - first:
+      213: 3130543764041539212
+    second: Anim_Shipper_23
+  - first:
+      213: 8043291148929156794
+    second: Anim_Shipper_24
+  - first:
+      213: 7924203725903525777
+    second: Anim_Shipper_25
+  - first:
+      213: -200878662353982908
+    second: Anim_Shipper_26
+  - first:
+      213: -6365124510943870256
+    second: Anim_Shipper_27
+  - first:
+      213: 1566849184410447625
+    second: Anim_Shipper_28
+  - first:
+      213: 2897678432087398992
+    second: Anim_Shipper_29
+  - first:
+      213: -6873264000460209557
+    second: Anim_Shipper_30
+  - first:
+      213: -7598740255096525890
+    second: Anim_Shipper_31
+  - first:
+      213: -2135546554798466598
+    second: Anim_Shipper_32
+  - first:
+      213: -6321937338658274085
+    second: Anim_Shipper_33
+  - first:
+      213: -446699068016838323
+    second: Anim_Shipper_34
+  - first:
+      213: -6132087414875923464
+    second: Anim_Shipper_35
+  - first:
+      213: 284450551396820359
+    second: Anim_Shipper_36
+  - first:
+      213: -1026316194339227123
+    second: Anim_Shipper_37
+  - first:
+      213: 2301479024688925202
+    second: Anim_Shipper_38
+  - first:
+      213: 3052745314193419319
+    second: Anim_Shipper_39
+  - first:
+      213: -5900341061009901599
+    second: Anim_Shipper_40
+  - first:
+      213: -2818070636368713200
+    second: Anim_Shipper_41
+  - first:
+      213: 2976466288841981218
+    second: Anim_Shipper_42
+  - first:
+      213: 2221207526659844599
+    second: Anim_Shipper_43
+  - first:
+      213: -3540151149254816760
+    second: Anim_Shipper_44
+  - first:
+      213: -5305135340802905307
+    second: Anim_Shipper_45
+  - first:
+      213: -4506971006045203747
+    second: Anim_Shipper_46
+  - first:
+      213: 7342943125215283026
+    second: Anim_Shipper_47
+  - first:
+      213: -1458794281672309260
+    second: Anim_Shipper_48
+  - first:
+      213: 2393326164844742327
+    second: Anim_Shipper_49
+  - first:
+      213: 1346994304917031234
+    second: Anim_Shipper_50
+  - first:
+      213: -4001426347771549497
+    second: Anim_Shipper_51
+  - first:
+      213: 4207679714479807588
+    second: Anim_Shipper_52
+  - first:
+      213: -6690103047043035051
+    second: Anim_Shipper_53
+  - first:
+      213: -6739576858954690458
+    second: Anim_Shipper_54
+  - first:
+      213: 2261860506355080948
+    second: Anim_Shipper_55
+  - first:
+      213: -2596411242134168264
+    second: Anim_Shipper_56
+  - first:
+      213: 7269807166255615343
+    second: Anim_Shipper_57
+  - first:
+      213: -3424287042680823788
+    second: Anim_Shipper_58
+  - first:
+      213: 4697309651245512836
+    second: Anim_Shipper_59
+  - first:
+      213: 3185368128366349749
+    second: Anim_Shipper_60
+  - first:
+      213: -6028060885137072384
+    second: Anim_Shipper_61
+  - first:
+      213: 2255669550407975045
+    second: Anim_Shipper_62
+  - first:
+      213: -6299165143666758350
+    second: Anim_Shipper_63
+  - first:
+      213: -4569143915404446018
+    second: Anim_Shipper_64
+  - first:
+      213: 1967785406460439013
+    second: Anim_Shipper_65
+  - first:
+      213: -2076290890727080197
+    second: Anim_Shipper_66
+  - first:
+      213: -1781411177832004679
+    second: Anim_Shipper_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Anim_Shipper_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 187
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ca07437eaab04d0800000000000000
+      internalID: -3167250002931045255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_1
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 187
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2545369472223790800000000000000
+      internalID: -7551935741015276242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_2
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 148
+        width: 71
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0378c013b0460e570800000000000000
+      internalID: 8493898896451077936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_3
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 181
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8981ee8a0d70ab390800000000000000
+      internalID: -7801914811697194856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_4
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 123
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71438befda95705e0800000000000000
+      internalID: -1943486110349380585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_5
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 121
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f58678d51c358530800000000000000
+      internalID: 3856554720436323825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_6
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 121
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bca2bbee52ea5900800000000000000
+      internalID: 674099991554469044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_7
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 121
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400f6064a0ab66250800000000000000
+      internalID: 5937637712021876740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_8
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 108
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4c666e94da64340800000000000000
+      internalID: 4847752581820630228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_9
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 191
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d45a0cf188270620800000000000000
+      internalID: 2740203437022663893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_10
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 101
+        width: 142
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde2d65f1f4336bc0800000000000000
+      internalID: -3791128247506489637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_11
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 105
+        width: 150
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1394a8b0f1f448d50800000000000000
+      internalID: 6738597937209297201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_12
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 193
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88378a60a703f49c0800000000000000
+      internalID: -3940877848270048376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_13
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 101
+        width: 150
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb270c57a6074750800000000000000
+      internalID: 6289002720519465967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_14
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 196
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c5457adf7ab46f0800000000000000
+      internalID: -699280609250092030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_15
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 101
+        width: 153
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1959033ba0696e90800000000000000
+      internalID: -7031983054750394082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_16
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 157
+        width: 91
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a63fbedaaef01e0800000000000000
+      internalID: -2229305257816266179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_17
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 157
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080a3e915ae97c6e0800000000000000
+      internalID: -1817309492679565184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_18
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 184
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61fa79dce55f4fa0800000000000000
+      internalID: -5814334118162665107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_19
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 177
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de83f40ae0c590940800000000000000
+      internalID: 5262838857447979245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_20
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 100
+        width: 109
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65be3f38be6ed66c0800000000000000
+      internalID: -4148405782532854954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_21
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 105
+        width: 75
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eecd63cc2c009d50800000000000000
+      internalID: 6741902028570480354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_22
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 153
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ace00c65af97800800000000000000
+      internalID: 610794474981739166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_23
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 152
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e928197fce17b20800000000000000
+      internalID: 3130543764041539212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_24
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 151
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab647fc4fa28f9f60800000000000000
+      internalID: 8043291148929156794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_25
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 152
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1977e42fd4d68fd60800000000000000
+      internalID: 7924203725903525777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_26
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 153
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a6f6fbbe5563df0800000000000000
+      internalID: -200878662353982908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_27
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 144
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d20f0e2bf88aa7a0800000000000000
+      internalID: -6365124510943870256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_28
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 166
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f256d18019eb510800000000000000
+      internalID: 1566849184410447625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_29
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 156
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a51e17e2f963820800000000000000
+      internalID: 2897678432087398992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_30
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 167
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62c615cec24d90a0800000000000000
+      internalID: -6873264000460209557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_31
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 157
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebba2827ff9db8690800000000000000
+      internalID: -7598740255096525890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_32
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 118
+        width: 238
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad99de719b30d52e0800000000000000
+      internalID: -2135546554798466598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_33
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 121
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4cefc4c77f348a0800000000000000
+      internalID: -6321937338658274085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_34
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1
+        width: 187
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49bb5970910dc9f0800000000000000
+      internalID: -446699068016838323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_35
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 140
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb5da04cf276eaa0800000000000000
+      internalID: -6132087414875923464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_36
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 134
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 785eb28f44292f300800000000000000
+      internalID: 284450551396820359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_37
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 140
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0afd21ebdac1c1f0800000000000000
+      internalID: -1026316194339227123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_38
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 106
+        width: 73
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a889caafe70ff10800000000000000
+      internalID: 2301479024688925202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_39
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73cac3a60b78d5a20800000000000000
+      internalID: 3052745314193419319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_40
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 6
+        width: 208
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e77adcf017cd1ea0800000000000000
+      internalID: -5900341061009901599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_41
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1
+        width: 143
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01aa84fdfa334e8d0800000000000000
+      internalID: -2818070636368713200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_42
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1
+        width: 143
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22df958d1588e4920800000000000000
+      internalID: 2976466288841981218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_43
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 95
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9ebfe1a7053de10800000000000000
+      internalID: 2221207526659844599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_44
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 101
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80cc979494bdedec0800000000000000
+      internalID: -3540151149254816760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_45
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 96
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b621ee38f5066b0800000000000000
+      internalID: -5305135340802905307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_46
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 87
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2d0bbbfb50471c0800000000000000
+      internalID: -4506971006045203747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_47
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 2
+        width: 125
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2578a582edf57e560800000000000000
+      internalID: 7342943125215283026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_48
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1
+        width: 156
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f50d80745251cbe0800000000000000
+      internalID: -1458794281672309260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_49
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 89
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6083f677dc63120800000000000000
+      internalID: 2393326164844742327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_50
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 1
+        width: 150
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249cd030f2c71b210800000000000000
+      internalID: 1346994304917031234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_51
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 89
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8203aefe31878c0800000000000000
+      internalID: -4001426347771549497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_52
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1
+        width: 158
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c9f26386ea46a30800000000000000
+      internalID: 4207679714479807588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_53
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 85
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550dd3279baf723a0800000000000000
+      internalID: -6690103047043035051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_54
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 1
+        width: 139
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6601099fd863872a0800000000000000
+      internalID: -6739576858954690458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_55
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1
+        width: 149
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe97cc852eb36f10800000000000000
+      internalID: 2261860506355080948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_56
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1
+        width: 146
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d13cd4bb1b7fbd0800000000000000
+      internalID: -2596411242134168264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_57
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 67
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d4142c91b83e460800000000000000
+      internalID: 7269807166255615343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_58
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 71
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410690cc31d7a70d0800000000000000
+      internalID: -3424287042680823788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_59
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 49
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488b08a8d32303140800000000000000
+      internalID: 4697309651245512836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_60
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 43
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd802a9f63b43c20800000000000000
+      internalID: 3185368128366349749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_61
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 76
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f5af02096085ca0800000000000000
+      internalID: -6028060885137072384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_62
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 57
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5808bba418fbd4f10800000000000000
+      internalID: 2255669550407975045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_63
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 29
+        width: 18
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d683e1daed498a0800000000000000
+      internalID: -6299165143666758350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_64
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 34
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb63eaa31d32790c0800000000000000
+      internalID: -4569143915404446018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_65
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 32
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9a542c66afe4b10800000000000000
+      internalID: 1967785406460439013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_66
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 21
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe35df7f688f23e0800000000000000
+      internalID: -2076290890727080197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anim_Shipper_67
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 1
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3c96ad8f72747e0800000000000000
+      internalID: -1781411177832004679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Anim_Shipper_0: -3167250002931045255
+      Anim_Shipper_1: -7551935741015276242
+      Anim_Shipper_10: -3791128247506489637
+      Anim_Shipper_11: 6738597937209297201
+      Anim_Shipper_12: -3940877848270048376
+      Anim_Shipper_13: 6289002720519465967
+      Anim_Shipper_14: -699280609250092030
+      Anim_Shipper_15: -7031983054750394082
+      Anim_Shipper_16: -2229305257816266179
+      Anim_Shipper_17: -1817309492679565184
+      Anim_Shipper_18: -5814334118162665107
+      Anim_Shipper_19: 5262838857447979245
+      Anim_Shipper_2: 8493898896451077936
+      Anim_Shipper_20: -4148405782532854954
+      Anim_Shipper_21: 6741902028570480354
+      Anim_Shipper_22: 610794474981739166
+      Anim_Shipper_23: 3130543764041539212
+      Anim_Shipper_24: 8043291148929156794
+      Anim_Shipper_25: 7924203725903525777
+      Anim_Shipper_26: -200878662353982908
+      Anim_Shipper_27: -6365124510943870256
+      Anim_Shipper_28: 1566849184410447625
+      Anim_Shipper_29: 2897678432087398992
+      Anim_Shipper_3: -7801914811697194856
+      Anim_Shipper_30: -6873264000460209557
+      Anim_Shipper_31: -7598740255096525890
+      Anim_Shipper_32: -2135546554798466598
+      Anim_Shipper_33: -6321937338658274085
+      Anim_Shipper_34: -446699068016838323
+      Anim_Shipper_35: -6132087414875923464
+      Anim_Shipper_36: 284450551396820359
+      Anim_Shipper_37: -1026316194339227123
+      Anim_Shipper_38: 2301479024688925202
+      Anim_Shipper_39: 3052745314193419319
+      Anim_Shipper_4: -1943486110349380585
+      Anim_Shipper_40: -5900341061009901599
+      Anim_Shipper_41: -2818070636368713200
+      Anim_Shipper_42: 2976466288841981218
+      Anim_Shipper_43: 2221207526659844599
+      Anim_Shipper_44: -3540151149254816760
+      Anim_Shipper_45: -5305135340802905307
+      Anim_Shipper_46: -4506971006045203747
+      Anim_Shipper_47: 7342943125215283026
+      Anim_Shipper_48: -1458794281672309260
+      Anim_Shipper_49: 2393326164844742327
+      Anim_Shipper_5: 3856554720436323825
+      Anim_Shipper_50: 1346994304917031234
+      Anim_Shipper_51: -4001426347771549497
+      Anim_Shipper_52: 4207679714479807588
+      Anim_Shipper_53: -6690103047043035051
+      Anim_Shipper_54: -6739576858954690458
+      Anim_Shipper_55: 2261860506355080948
+      Anim_Shipper_56: -2596411242134168264
+      Anim_Shipper_57: 7269807166255615343
+      Anim_Shipper_58: -3424287042680823788
+      Anim_Shipper_59: 4697309651245512836
+      Anim_Shipper_6: 674099991554469044
+      Anim_Shipper_60: 3185368128366349749
+      Anim_Shipper_61: -6028060885137072384
+      Anim_Shipper_62: 2255669550407975045
+      Anim_Shipper_63: -6299165143666758350
+      Anim_Shipper_64: -4569143915404446018
+      Anim_Shipper_65: 1967785406460439013
+      Anim_Shipper_66: -2076290890727080197
+      Anim_Shipper_67: -1781411177832004679
+      Anim_Shipper_7: 5937637712021876740
+      Anim_Shipper_8: 4847752581820630228
+      Anim_Shipper_9: 2740203437022663893
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

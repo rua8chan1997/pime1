@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: e786773fcee70e34a9007970e41baa86
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6010478325543703697
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_0
+  - first:
+      213: -3745847752204379954
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_1
+  - first:
+      213: 7366202737694204355
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_2
+  - first:
+      213: -6278242052859933111
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_3
+  - first:
+      213: 2407442132257745710
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_4
+  - first:
+      213: -6986616731724517371
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_5
+  - first:
+      213: -5203764259982846691
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_6
+  - first:
+      213: -1532213444424921784
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_7
+  - first:
+      213: -4497538467038942702
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_8
+  - first:
+      213: -932031135902625417
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_9
+  - first:
+      213: -5892191469272738703
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_10
+  - first:
+      213: 7572595169738365103
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_11
+  - first:
+      213: 4641886638070609780
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_12
+  - first:
+      213: 723345870085196432
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_13
+  - first:
+      213: -7605608605076166251
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_14
+  - first:
+      213: -3124042082176637410
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_15
+  - first:
+      213: 1759760027721005132
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_16
+  - first:
+      213: 4846281194672690921
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_17
+  - first:
+      213: 4688448773087758576
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_18
+  - first:
+      213: -4625110413051982964
+    second: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 57
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b68cbcecd769ca0800000000000000
+      internalID: -6010478325543703697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_1
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 211
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec89923d053140cc0800000000000000
+      internalID: -3745847752204379954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_2
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 134
+        width: 56
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1e5c3bc520a3660800000000000000
+      internalID: 7366202737694204355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_3
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 144
+        width: 53
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e4d51dd143fd8a0800000000000000
+      internalID: -6278242052859933111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_4
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 171
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b28863dd3f86120800000000000000
+      internalID: 2407442132257745710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_5
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 162
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50072c3691d8a0f90800000000000000
+      internalID: -6986616731724517371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_6
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 153
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1559dce9f388c7b0800000000000000
+      internalID: -5203764259982846691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 73
+        width: 141
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d89f48dfb7cbae0800000000000000
+      internalID: -1532213444424921784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_8
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 73
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a2d7cd7988591c0800000000000000
+      internalID: -4497538467038942702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_9
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 112
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7719be8be92c013f0800000000000000
+      internalID: -932031135902625417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_10
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 72
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174596da31bba3ea0800000000000000
+      internalID: -5892191469272738703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_11
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 94
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa818108f23471960800000000000000
+      internalID: 7572595169738365103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 141
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477b4d5bd4b4b6040800000000000000
+      internalID: 4641886638070609780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_13
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a8c248c37d90a00800000000000000
+      internalID: 723345870085196432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_14
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599e7c91543737690800000000000000
+      internalID: -7605608605076166251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_15
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 37
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e166d74374c25a4d0800000000000000
+      internalID: -3124042082176637410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_16
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 1
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48fd3eeb6ceb6810800000000000000
+      internalID: 1759760027721005132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_17
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e61f12e113714340800000000000000
+      internalID: 4846281194672690921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_18
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f803839157b01140800000000000000
+      internalID: 4688448773087758576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_19
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 0
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b831f859e40dfb0800000000000000
+      internalID: -4625110413051982964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_0: -6010478325543703697
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_1: -3745847752204379954
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_10: -5892191469272738703
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_11: 7572595169738365103
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_12: 4641886638070609780
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_13: 723345870085196432
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_14: -7605608605076166251
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_15: -3124042082176637410
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_16: 1759760027721005132
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_17: 4846281194672690921
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_18: 4688448773087758576
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_19: -4625110413051982964
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_2: 7366202737694204355
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_3: -6278242052859933111
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_4: 2407442132257745710
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_5: -6986616731724517371
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_6: -5203764259982846691
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_7: -1532213444424921784
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_8: -4497538467038942702
+      sactx-0-512x256-Uncompressed-SimpleFileBrowserSpriteAtlas-2763adbf_9: -932031135902625417
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

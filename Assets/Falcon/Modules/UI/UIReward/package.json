@@ -1,0 +1,17 @@
+{
+  "name": "falcon.modules.ui.reward",
+  "displayName": "UI Reward",
+  "version": "2.0.1",
+  "unity": "6000.0",
+  "description": "Giao diện nhận thưởng",
+  "author": {
+    "name": "dongvv",
+    "email": "dongvv@falcongames.com"
+  },
+  "dependencies": {
+    "falcon.helpers.ui": "1.0.14",
+    "falcon.helpers.eventbus": "1.0.9",
+    "falcon.modules.core.gamedata": "1.1.1",
+    "falcon.helpers.configimporter.editor": "1.0.10"
+  }
+}

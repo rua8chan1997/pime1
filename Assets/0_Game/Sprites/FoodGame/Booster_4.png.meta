@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 20b3b25c8a6bc5b42865ba04eea4af11
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -176364896517674817
+    second: Booster_4_0
+  - first:
+      213: 6079305613419227188
+    second: Booster_4_1
+  - first:
+      213: 4998574023472700194
+    second: Booster_4_2
+  - first:
+      213: -5970052266414968015
+    second: Booster_4_3
+  - first:
+      213: 4945584527838456078
+    second: Booster_4_4
+  - first:
+      213: -8950846745409633695
+    second: Booster_4_5
+  - first:
+      213: 8460922437304781296
+    second: Booster_4_6
+  - first:
+      213: 4675519284377124617
+    second: Booster_4_7
+  - first:
+      213: -8673513928614695336
+    second: Booster_4_8
+  - first:
+      213: -4522322678776057119
+    second: Booster_4_9
+  - first:
+      213: -8895936069753283482
+    second: Booster_4_10
+  - first:
+      213: -8351695112403132845
+    second: Booster_4_11
+  - first:
+      213: 5143161612310950961
+    second: Booster_4_12
+  - first:
+      213: -1921368930208275724
+    second: Booster_4_13
+  - first:
+      213: -3181510815215927684
+    second: Booster_4_14
+  - first:
+      213: -5253452955398498617
+    second: Booster_4_15
+  - first:
+      213: 6390227305414984787
+    second: Booster_4_16
+  - first:
+      213: 4755111236120910601
+    second: Booster_4_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Booster_4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4
+        width: 463
+        height: 1797
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb82730af0d6d8df0800000000000000
+      internalID: -176364896517674817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_1
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 7
+        width: 384
+        height: 1782
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43824e0fe380e5450800000000000000
+      internalID: 6079305613419227188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_2
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 5
+        width: 404
+        height: 1676
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22bd59c37908e5540800000000000000
+      internalID: 4998574023472700194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_3
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 1345
+        width: 146
+        height: 420
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133f1d9281d162da0800000000000000
+      internalID: -5970052266414968015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_4
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 1343
+        width: 134
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09aa7cdcee32a440800000000000000
+      internalID: 4945584527838456078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_5
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 1218
+        width: 125
+        height: 465
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162c5e40f4438c380800000000000000
+      internalID: -8950846745409633695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_6
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 1218
+        width: 122
+        height: 475
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f90fabf02c3b6570800000000000000
+      internalID: 8460922437304781296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_7
+      rect:
+        serializedVersion: 2
+        x: 1745
+        y: 1571
+        width: 57
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f79c56408c2e040800000000000000
+      internalID: 4675519284377124617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_8
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 7
+        width: 285
+        height: 1344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ea482490d71a780800000000000000
+      internalID: -8673513928614695336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_9
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 486
+        width: 184
+        height: 730
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e23cd3eb7b7d31c0800000000000000
+      internalID: -4522322678776057119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_10
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 1115
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c55c9f6494b8480800000000000000
+      internalID: -8895936069753283482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_11
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 6
+        width: 267
+        height: 481
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e58d06b81d81c80800000000000000
+      internalID: -8351695112403132845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_12
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 485
+        width: 110
+        height: 620
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134383c9c3e206740800000000000000
+      internalID: 5143161612310950961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_13
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 6
+        width: 194
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f2a678432de555e0800000000000000
+      internalID: -1921368930208275724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_14
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 0
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ebdf915c009d3d0800000000000000
+      internalID: -3181510815215927684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_15
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 0
+        width: 80
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c61f3dfe5cf717b0800000000000000
+      internalID: -5253452955398498617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_16
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 0
+        width: 110
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354034d90e5aea850800000000000000
+      internalID: 6390227305414984787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster_4_17
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 0
+        width: 99
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b9470c97c8df140800000000000000
+      internalID: 4755111236120910601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Booster_4_0: -176364896517674817
+      Booster_4_1: 6079305613419227188
+      Booster_4_10: -8895936069753283482
+      Booster_4_11: -8351695112403132845
+      Booster_4_12: 5143161612310950961
+      Booster_4_13: -1921368930208275724
+      Booster_4_14: -3181510815215927684
+      Booster_4_15: -5253452955398498617
+      Booster_4_16: 6390227305414984787
+      Booster_4_17: 4755111236120910601
+      Booster_4_2: 4998574023472700194
+      Booster_4_3: -5970052266414968015
+      Booster_4_4: 4945584527838456078
+      Booster_4_5: -8950846745409633695
+      Booster_4_6: 8460922437304781296
+      Booster_4_7: 4675519284377124617
+      Booster_4_8: -8673513928614695336
+      Booster_4_9: -4522322678776057119
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

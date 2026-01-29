@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2717ba249347e9c49bf58bf680384c45, type: 3}
+  m_Name: SO_FCM_InAppPurchase_Config
+  m_EditorClassIdentifier: 
+  purchaseTimeout: 8
+  isValidateLocalIfTimeout: 1
+  products:
+  - productID: gold_1_99
+    defaultPrice: 1.99
+    type: 0
+  - productID: gold_4_99
+    defaultPrice: 4.99
+    type: 0
+  - productID: gold_9_99
+    defaultPrice: 9.99
+    type: 0
+  - productID: gold_24_99
+    defaultPrice: 24.99
+    type: 0
+  - productID: gold_49_99
+    defaultPrice: 49.99
+    type: 0
+  - productID: gold_99_99
+    defaultPrice: 99.99
+    type: 0
+  - productID: remove_ads
+    defaultPrice: 7.99
+    type: 1
+  - productID: remove_ads_bundle
+    defaultPrice: 9.99
+    type: 1
+  - productID: starter_pack
+    defaultPrice: 2.99
+    type: 1
+  - productID: s_bundle
+    defaultPrice: 9.99
+    type: 0
+  - productID: m_bundle
+    defaultPrice: 19.99
+    type: 0
+  - productID: l_bundle
+    defaultPrice: 49.99
+    type: 0
+  - productID: xl_bundle
+    defaultPrice: 99.99
+    type: 0
+  validations: []
+  loggers:
+  - enabled: 1
+    assemblyQualifiedTypeName: Falcon.Modules.InAppValidation.Appsflyer.Runtime.AppsflyerLogger,
+      Falcon.Modules.InAppValidation.Appsflyer.Runtime, Version=0.0.0.0, Culture=neutral,
+      PublicKeyToken=null
+    nameDisplay: AppsflyerLogger
+  - enabled: 1
+    assemblyQualifiedTypeName: Falcon.Modules.Core.InAppPurchase.Runtime.InternalLogger,
+      Falcon.Modules.Core.InAppPurchase.Runtime, Version=0.0.0.0, Culture=neutral,
+      PublicKeyToken=null
+    nameDisplay: InternalLogger

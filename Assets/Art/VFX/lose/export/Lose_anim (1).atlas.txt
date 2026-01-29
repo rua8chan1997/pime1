@@ -1,0 +1,67 @@
+Lose_anim (1).png
+size:472,472
+filter:Linear,Linear
+pma:true
+Bubble
+bounds:2,288,223,182
+offsets:1,1,225,184
+Eye1
+bounds:93,48,29,29
+offsets:1,1,31,31
+Eye2
+bounds:377,16,27,27
+offsets:1,1,29,29
+Eyebrow1
+bounds:406,19,31,24
+offsets:1,1,33,26
+Eyebrow2
+bounds:107,17,29,22
+offsets:1,1,31,24
+rotate:90
+Eyewhite1
+bounds:385,303,43,43
+offsets:1,1,45,45
+Eyewhite2
+bounds:335,3,40,40
+offsets:1,1,42,42
+Hair front
+bounds:2,79,207,128
+offsets:1,1,209,130
+rotate:90
+Head
+bounds:227,281,189,156
+offsets:1,1,191,158
+rotate:90
+Icon_heart break
+bounds:132,2,64,105
+offsets:1,1,66,107
+Layer 1
+bounds:132,109,74,94
+offsets:1,1,76,96
+arm1
+bounds:198,57,49,134
+rotate:90
+arm2
+bounds:198,8,47,135
+rotate:90
+body
+bounds:338,110,125,169
+hair back
+bounds:132,205,79,81
+offsets:1,1,81,83
+hat
+bounds:213,108,171,123
+offsets:1,1,173,125
+rotate:90
+leg1
+bounds:385,348,64,122
+leg2
+bounds:338,45,63,124
+rotate:90
+mouth
+bounds:93,11,35,12
+offsets:1,1,37,14
+rotate:90
+skewer
+bounds:2,3,89,74
+offsets:1,1,91,76

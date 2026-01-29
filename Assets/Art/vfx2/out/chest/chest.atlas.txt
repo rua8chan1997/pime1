@@ -1,0 +1,58 @@
+chest.png
+size:1688,1568
+filter:Linear,Linear
+pma:true
+Bronze_bottom
+bounds:941,16,366,124
+Bronze_bottom copy
+bounds:1398,394,382,142
+rotate:90
+Bronze_top close
+bounds:492,783,463,214
+Bronze_top close copy
+bounds:2,2,480,231
+Bronze_top open
+bounds:1016,1034,460,247
+Bronze_top open copy
+bounds:510,999,477,265
+Foam_bottom
+bounds:1546,29,366,124
+rotate:90
+Foam_bottom copy
+bounds:1542,397,382,142
+rotate:90
+Foam_top close
+bounds:949,314,439,214
+Foam_top close copy
+bounds:484,6,455,231
+Foam_top open
+bounds:949,530,447,246
+Foam_top open copy
+bounds:481,239,463,264
+Gold_ Bottom
+bounds:1390,9,383,154
+rotate:90
+Gold_ Bottom copy
+bounds:946,142,399,170
+Gold_ top close
+bounds:2,804,488,371
+Gold_ top close copy
+bounds:2,1177,506,388
+Gold_ top open
+bounds:1016,1283,487,282
+Gold_ top open copy
+bounds:510,1266,504,299
+Silver_bottom
+bounds:1478,781,383,155
+rotate:90
+Silver_bottom copy
+bounds:1505,1166,399,171
+rotate:90
+Silver_top close
+bounds:484,505,463,276
+Silver_top close copy
+bounds:2,509,480,293
+Silver_top open
+bounds:989,778,460,254
+Silver_top open copy
+bounds:2,235,477,272

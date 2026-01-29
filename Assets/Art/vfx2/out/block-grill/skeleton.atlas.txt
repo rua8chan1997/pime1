@@ -1,0 +1,25 @@
+skeleton.png
+size:892,224
+filter:Linear,Linear
+pma:true
+Layer 1
+bounds:2,5,261,216
+Lock
+bounds:801,29,71,77
+Paper
+bounds:513,103,171,118
+chain1
+bounds:686,108,113,100
+rotate:90
+chain2
+bounds:513,2,113,99
+chain3
+bounds:686,6,113,100
+chain4
+bounds:788,108,113,100
+rotate:90
+countDown
+bounds:265,10,246,211
+lock top
+bounds:628,46,55,48
+rotate:90

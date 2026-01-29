@@ -1,0 +1,10 @@
+Box_anim.png
+size:248,168
+filter:Linear,Linear
+pma:true
+Lid
+bounds:125,2,162,120
+rotate:90
+Lid open
+bounds:2,2,162,121
+rotate:90

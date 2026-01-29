@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ef774dd22760f946b6511b9b9e68799, type: 3}
+  m_Name: Button DOT Animation Settings
+  m_EditorClassIdentifier: 
+  duration: 0.1
+  toLocalRelativePos: {x: 0, y: -5}
+  moveLocalPosAnimCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: -0.65458775
+      outSlope: -0.65458775
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.15492964
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  toZAngle: -5
+  rotateAnimCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.47522527
+      value: 0.2772944
+      inSlope: 0.012220729
+      outSlope: 0.012220729
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.43552962
+      outWeight: 1
+    - serializedVersion: 3
+      time: 0.7701614
+      value: -0.051306363
+      inSlope: -0.0027222664
+      outSlope: -0.0027222664
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.41916266
+      outWeight: 1
+    - serializedVersion: 3
+      time: 1.0023499
+      value: -0.00008392334
+      inSlope: -1.9474558
+      outSlope: -1.9474558
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.2526814
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  toScale: {x: 0.95, y: 0.95}
+  scaleAnimCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 2
+      outSlope: 2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

@@ -1,0 +1,57 @@
+using System;
+using System.Threading;
+using Falcon.FalconCore.Scripts.Utils.FActions.Base;
+using Falcon.FalconCore.Scripts.Utils.FActions.Variances.Starts;
+
+namespace Falcon.FalconCore.Scripts.Controllers
+{
+    public class WaitInit : ChainAction
+    {
+        public WaitInit(IContinuableAction action) : base(action)
+        {
+        }
+        
+        public WaitInit(Action action) : this(new UnitAction(action))
+        {
+        }
+
+        public override bool CanInvoke()
+        {
+            return base.CanInvoke();
+        }
+    }
+
+    public class WaitInit<T> : WaitInit, IChainAction<T>
+    {
+        public WaitInit(IContinuableAction<T> action) : base(action)
+        {
+        }
+
+        public WaitInit(Func<T> action) : this(new UnitAction<T>(action))
+        {
+        }
+
+        public bool TryInvoke(out T result)
+        {
+            if (CanInvoke())
+            {
+                Invoke();
+                result = Result;
+                return true;
+            }
+            else
+            {
+                result = default(T);
+                return false;
+            }
+        }
+
+        public override bool CanInvoke()
+        {
+            return base.CanInvoke();
+        }
+
+        public T Result => ((IContinuableAction<T>)BaseAction).Result;
+    
+    }
+}
